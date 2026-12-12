@@ -1,21 +1,398 @@
-<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>چوب کاوه | پیش‌نمایش فروشگاه</title><style>@font-face{font-family:Vazirmatn;src:local('Vazirmatn'),local('Tahoma');font-display:swap}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Vazirmatn,Tahoma,Arial,sans-serif;background:#fbf7f0;color:#2d1b10;line-height:1.8}a{color:inherit;text-decoration:none}.container{width:min(1180px,92%);margin-inline:auto}
-.site-header{position:sticky;top:0;z-index:20;background:rgba(251,247,240,.92);backdrop-filter:blur(14px);border-bottom:1px solid #eadfce}.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:14px 0}.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:24px;line-height:1.2}.brand small{display:block;font-size:11px;font-weight:500;color:#8a6a50}.brand-mark{display:grid;place-items:center;width:46px;height:46px;border-radius:15px;background:linear-gradient(145deg,#7b4522,#3d2112);color:#fff}.main-nav{display:flex;gap:26px;font-weight:700}.main-nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}.cart-link{background:#2d1b10;color:#fff;padding:9px 18px;border-radius:999px;font-weight:800}
-.hero{overflow:hidden;background:radial-gradient(circle at 15% 20%,#efd7b8,transparent 34%),linear-gradient(135deg,#fff8ec,#f3dfc3)}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;min-height:560px;gap:40px;padding:70px 0}.eyebrow{color:#9a5a28;font-weight:900;letter-spacing:.02em}.hero h1{font-size:clamp(44px,7vw,82px);line-height:1.15;margin:8px 0 18px}.hero p{font-size:19px;color:#65452d}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.button{display:inline-block;background:#6f3d1d;color:#fff;padding:13px 24px;border-radius:999px;font-weight:900;border:1px solid #6f3d1d}.button.ghost{background:transparent;color:#6f3d1d}.button.light{background:#fff;color:#4a2812;border-color:#fff}
-.hero-art{position:relative;height:440px}.board{position:absolute;inset:55px 80px 65px 35px;border-radius:48% 52% 46% 54%/58% 45% 55% 42%;background:repeating-radial-gradient(ellipse at 45% 45%,#a96a35 0 12px,#8a5127 13px 24px,#c1844b 25px 37px);box-shadow:0 35px 70px rgba(73,39,17,.28);transform:rotate(-8deg)}.bowl{position:absolute;width:220px;height:120px;right:15px;bottom:45px;border-radius:0 0 120px 120px;background:linear-gradient(#d49a5f,#71401f);box-shadow:inset 0 18px 0 #5b3319,0 25px 45px rgba(73,39,17,.25)}.spoon{position:absolute;width:34px;height:280px;left:30px;bottom:25px;border-radius:999px;background:linear-gradient(90deg,#8a5127,#d49a5f,#8a5127);transform:rotate(28deg)}.spoon:before{content:'';position:absolute;top:-55px;left:-23px;width:80px;height:105px;border-radius:50%;background:radial-gradient(ellipse,#e0aa6d,#8a5127)}
-.section{padding:72px 0}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:28px}.section h2,.cta h2{font-size:clamp(30px,4vw,46px);margin:0;line-height:1.3}.woocommerce ul.products{display:grid!important;grid-template-columns:repeat(4,1fr);gap:20px}.woocommerce ul.products::before,.woocommerce ul.products::after{display:none!important}.woocommerce ul.products li.product{width:auto!important;margin:0!important;background:#fff;border:1px solid #eadfce;border-radius:22px;padding:18px;box-shadow:0 12px 35px rgba(73,39,17,.06)}.woocommerce ul.products li.product img{border-radius:16px;aspect-ratio:1;object-fit:cover;background:linear-gradient(145deg,#e8c79d,#a96a35)}.woocommerce ul.products li.product .price{color:#7b4522;font-weight:900}.woocommerce a.button,.woocommerce button.button{background:#6f3d1d!important;color:#fff!important;border-radius:999px!important;padding:11px 18px!important}
-.benefits{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding-bottom:72px}.benefits article{background:#fff;border:1px solid #eadfce;border-radius:20px;padding:22px}.benefits p{color:#7a5b42;margin:4px 0 0}.cta{display:flex;justify-content:space-between;align-items:center;gap:30px;background:linear-gradient(135deg,#3d2112,#7b4522);color:#fff;border-radius:30px;padding:42px;margin-bottom:80px}.cta .eyebrow{color:#f0c48d}.content-card{background:#fff;border-radius:24px;padding:36px;border:1px solid #eadfce}.site-footer{background:#24140b;color:#f7eadc;padding:55px 0 24px}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:35px}.footer-grid a{display:block;color:#dcc3aa}.footer-grid p{color:#dcc3aa}.copyright{border-top:1px solid #4a2d1b;margin-top:35px;padding-top:18px;color:#b99b80}
-@media(max-width:850px){.main-nav{display:none}.hero-grid{grid-template-columns:1fr;min-height:auto;padding:48px 0}.hero-art{height:330px}.woocommerce ul.products{grid-template-columns:repeat(2,1fr)}.benefits{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:1fr}.cta{flex-direction:column;align-items:flex-start;padding:28px}}
-@media(max-width:520px){.woocommerce ul.products,.benefits{grid-template-columns:1fr}.brand{font-size:20px}.cart-link{padding:8px 12px}}
-.preview-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.preview-card{background:#fff;border:1px solid #eadfce;border-radius:22px;padding:18px}.preview-photo{width:100%;height:280px;object-fit:cover;border-radius:16px;margin-bottom:16px}.preview-card small{display:block;color:#8a6a50}.preview-img{height:210px;border-radius:16px;background:repeating-radial-gradient(ellipse at 45% 45%,#b9783f 0 14px,#8a5127 15px 28px,#d49a5f 29px 42px);margin-bottom:16px}.preview-card strong{display:block;color:#7b4522;margin-bottom:14px}@media(max-width:850px){.preview-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:520px){.preview-grid{grid-template-columns:1fr}}</style></head><body>
-<header class="site-header"><div class="container nav-wrap"><a class="brand"><span class="brand-mark">ک</span><span>چوب کاوه<small>مصنوعات چوبی دست‌ساز</small></span></a><nav class="main-nav"><a>فروشگاه</a><a>ست هدیه</a><a>سفارش سازمانی</a><a>درباره ما</a></nav><a class="cart-link">سبد خرید (۰)</a></div></header>
-<section class="hero"><div class="container hero-grid"><div><p class="eyebrow">دست‌ساز • طبیعی • ماندگار</p><h1>گرمای چوب،<br>روی میز زندگی شما</h1><p>تخته سرو، کاسه و ست‌های هدیه چوبی با پرداخت ایمن غذایی و امکان حکاکی شخصی.</p><div class="actions"><a class="button">مشاهده محصولات</a><a class="button ghost">سفارش سازمانی</a></div></div><div class="hero-art"><div class="board"></div><div class="bowl"></div><div class="spoon"></div></div></div></section>
-<section class="container section"><div class="section-head"><div><p class="eyebrow">منتخب فروشگاه</p><h2>محصولات شاخص</h2></div><a>همه محصولات ←</a></div><div class="preview-grid">
-<article class="preview-card"><img class="preview-photo" src="assets/kaveh-wave.jpg" alt="اردوخوری سه‌خانه موج کاوه"><h3>اردوخوری سه‌خانه «موج کاوه»</h3><small>Kaveh Wave</small><strong>۲۹٬۰۰۰٬۰۰۰ ریال • $69</strong><a class="button">افزودن به سبد</a></article>
-<article class="preview-card"><img class="preview-photo" src="assets/kaveh-fivefold.jpg" alt="اردوخوری پنج‌خانه پنج‌خوان کاوه"><h3>اردوخوری پنج‌خانه «پنج‌خوان کاوه»</h3><small>Kaveh Fivefold</small><strong>۳۴٬۰۰۰٬۰۰۰ ریال • $79</strong><a class="button">افزودن به سبد</a></article>
-<article class="preview-card"><img class="preview-photo" src="assets/five-springs.jpg" alt="اردوخوری پنج‌کاسه پنج چشمه"><h3>اردوخوری پنج‌کاسه «پنج چشمه»</h3><small>Five Springs</small><strong>۳۲٬۰۰۰٬۰۰۰ ریال • $75</strong><a class="button">افزودن به سبد</a></article>
-<article class="preview-card"><img class="preview-photo" src="assets/kaveh-leaf.jpg" alt="ظرف بیضی منبت‌کاری برگ کاوه"><h3>ظرف بیضی منبت‌کاری «برگ کاوه»</h3><small>Kaveh Leaf</small><strong>۲۴٬۰۰۰٬۰۰۰ ریال • $59</strong><a class="button">افزودن به سبد</a></article>
-</div></section>
-<section class="container benefits"><article><strong>پرداخت ایمن غذایی</strong><p>روغن و پوشش مناسب تماس با غذا</p></article><article><strong>حکاکی شخصی</strong><p>اسم، لوگو و پیام هدیه</p></article><article><strong>بسته‌بندی ضدضربه</strong><p>ارسال امن داخلی و صادراتی</p></article><article><strong>سفارش عمده</strong><p>کافه، رستوران و سازمان‌ها</p></article></section>
-<section class="container cta"><div><p class="eyebrow">برای کسب‌وکارها</p><h2>برندتان را روی چوب حک کنید</h2><p>ست هدیه و ظروف اختصاصی با طراحی هماهنگ با هویت برند.</p></div><a class="button light">درخواست مشاوره</a></section>
-<footer class="site-footer"><div class="container footer-grid"><div><strong>چوب کاوه</strong><p>ظروف و مصنوعات چوبی دست‌ساز برای خانه، هدیه و کسب‌وکار.</p></div><div><strong>دسترسی سریع</strong><a>فروشگاه</a><a>سفارش سازمانی</a><a>ارسال و بازگشت</a></div><div><strong>فروش بین‌المللی</strong><p>کاتالوگ انگلیسی و سفارش عمده صادراتی به‌زودی.</p></div></div></footer></body></html>
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>چوب کاوه | فروشگاه مصنوعات چوبی دست‌ساز</title>
+<meta name="description" content="فروشگاه چوب کاوه؛ اردوخوری و ظروف چوبی دست‌ساز">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#f5f5f5;color:#232933;line-height:1.7}
+a{color:inherit;text-decoration:none}button,input,select{font:inherit}button{cursor:pointer}
+.container{width:min(1320px,94%);margin-inline:auto}
+.topbar{background:#3d2112;color:#fff;font-size:13px;padding:7px 0;text-align:center}
+header{position:sticky;top:0;z-index:50;background:#fff;box-shadow:0 1px 8px rgba(0,0,0,.08)}
+.head{display:flex;align-items:center;gap:22px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:9px;font-size:27px;font-weight:900;color:#6f3d1d;white-space:nowrap}
+.logo-mark{display:grid;place-items:center;width:46px;height:46px;border-radius:13px;background:linear-gradient(145deg,#8a5127,#3d2112);color:#fff}
+.logo small{display:block;font-size:11px;color:#8a6a50;font-weight:400}
+.search{flex:1;display:flex;background:#f0f0f1;border-radius:9px;padding:0 14px;align-items:center;gap:8px}
+.search input{flex:1;border:0;background:transparent;padding:13px 0;outline:0;min-width:0}
+.head-actions{display:flex;gap:10px;align-items:center}
+.account-btn,.cart-btn{border:1px solid #e0e0e2;background:#fff;border-radius:9px;padding:10px 15px;font-weight:700;position:relative;white-space:nowrap}
+.cart-btn{border:0;font-size:21px;padding:8px 12px}
+.cart-count{position:absolute;top:1px;left:1px;background:#ef4056;color:#fff;border-radius:999px;min-width:20px;height:20px;display:grid;place-items:center;font-size:12px;padding:0 5px}
+nav{border-top:1px solid #f0f0f1}
+.nav{display:flex;gap:28px;padding:9px 0;font-size:14px;color:#555;overflow-x:auto;white-space:nowrap}
+.nav a:hover{color:#6f3d1d}.nav .hot{color:#ef4056;font-weight:800}
+.hero{margin:18px auto;display:grid;grid-template-columns:2.15fr 1fr;gap:16px}
+.banner{border-radius:16px;overflow:hidden;position:relative;min-height:320px;background:linear-gradient(90deg,rgba(45,27,16,.82),rgba(45,27,16,.18)),url('assets/kaveh-wave.jpg') center/cover;color:#fff;padding:42px;display:flex;flex-direction:column;justify-content:center}
+.banner h1{font-size:clamp(30px,4.5vw,52px);line-height:1.25;margin:6px 0}
+.banner p{max-width:520px;color:#f7eadc}
+.btn{display:inline-block;border:0;background:#ef4056;color:#fff;border-radius:9px;padding:11px 22px;font-weight:800;text-align:center}
+.btn.brown{background:#6f3d1d}.btn.light{background:#fff;color:#6f3d1d}.btn:disabled{opacity:.55;cursor:not-allowed}
+.side-banners{display:grid;gap:16px}
+.side{border-radius:16px;padding:24px;color:#fff;min-height:152px;background:linear-gradient(90deg,rgba(61,33,18,.85),rgba(61,33,18,.25)),url('assets/five-springs.jpg') center/cover}
+.side:nth-child(2){background-image:linear-gradient(90deg,rgba(61,33,18,.85),rgba(61,33,18,.25)),url('assets/kaveh-leaf.jpg')}
+.side h3{margin:0 0 4px;font-size:22px}.side p{margin:0;color:#f7eadc;font-size:14px}
+.services{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:8px auto 20px}
+.service{background:#fff;border-radius:13px;padding:16px;text-align:center;font-size:13px;color:#555}
+.service b{display:block;font-size:24px;margin-bottom:4px}
+.cats{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin:26px auto}
+.cat{text-align:center;font-size:14px;font-weight:700}
+.cat img{width:92px;height:92px;object-fit:cover;border-radius:50%;border:3px solid #fff;box-shadow:0 3px 12px rgba(0,0,0,.12);display:block;margin-bottom:7px}
+.offers{background:linear-gradient(135deg,#7b1f2b,#ef4056);border-radius:18px;padding:22px;margin:24px auto;color:#fff}
+.offers-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.offers h2{margin:0}.timer{background:rgba(255,255,255,.18);padding:5px 13px;border-radius:8px;font-weight:800}
+.product-row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.card{background:#fff;border-radius:13px;padding:14px;color:#232933;position:relative;display:flex;flex-direction:column;transition:.2s;border:1px solid transparent}
+.card:hover{box-shadow:0 8px 24px rgba(0,0,0,.1);transform:translateY(-2px)}
+.card img{width:100%;height:230px;object-fit:cover;border-radius:10px;background:#eee}
+.badge{position:absolute;top:22px;right:22px;background:#ef4056;color:#fff;border-radius:999px;padding:2px 9px;font-size:13px;font-weight:800;z-index:2}
+.card h3{font-size:16px;margin:12px 0 3px;min-height:52px}
+.en{color:#9a9a9a;font-size:13px}
+.rate{color:#f9a825;font-size:14px;margin:5px 0}
+.old{color:#c0c2c5;text-decoration:line-through;font-size:14px;text-align:left}
+.price{display:flex;justify-content:flex-end;gap:5px;align-items:baseline;font-weight:900;font-size:19px}
+.price small{font-size:12px;font-weight:400;color:#555}
+.toman{text-align:left;color:#81858b;font-size:12px;margin-bottom:10px}
+.card .btn{margin-top:auto;width:100%}
+.section{background:#fff;border-radius:18px;padding:24px;margin:24px auto}
+.section-head{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.section h2{margin:0}
+.sort{border:1px solid #e0e0e2;border-radius:8px;padding:9px;background:#fff}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.grid .card{border-color:#f0f0f1}
+.b2b{background:linear-gradient(135deg,#3d2112,#7b4522);color:#fff;border-radius:18px;padding:34px;margin:24px auto;display:flex;justify-content:space-between;gap:24px;align-items:center}
+.b2b h2{margin:0 0 6px}.b2b p{margin:0;color:#f0dcc7}
+footer{background:#fff;border-top:1px solid #e7e7e7;margin-top:34px;padding:34px 0 20px;color:#555}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:28px}
+footer h4{color:#232933;margin-top:0}footer a{display:block;margin:7px 0}
+.copy{border-top:1px solid #eee;margin-top:24px;padding-top:16px;text-align:center;font-size:13px;color:#999}
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:90;display:none}
+.overlay.open{display:block}
+.drawer{position:fixed;top:0;left:0;height:100dvh;width:min(430px,94vw);background:#fff;z-index:100;transform:translateX(-105%);transition:.25s;display:flex;flex-direction:column;box-shadow:8px 0 30px rgba(0,0,0,.18)}
+.drawer.open{transform:none}
+.drawer-head{display:flex;justify-content:space-between;align-items:center;padding:18px;border-bottom:1px solid #eee}
+.drawer-head h3{margin:0}.close{border:0;background:#f5f5f5;width:36px;height:36px;border-radius:50%;font-size:18px}
+.cart-items{flex:1;overflow:auto;padding:14px 18px}
+.cart-item{display:grid;grid-template-columns:78px 1fr;gap:12px;padding:13px 0;border-bottom:1px solid #f0f0f1}
+.cart-item img{width:78px;height:78px;object-fit:cover;border-radius:9px}
+.cart-item h4{margin:0 0 4px;font-size:14px}
+.qty{display:inline-flex;align-items:center;gap:12px;border:1px solid #e0e0e2;border-radius:8px;padding:3px 10px;margin-top:7px}
+.qty button{border:0;background:none;color:#ef4056;font-size:18px;font-weight:900}
+.remove{border:0;background:none;color:#999;font-size:13px;margin-right:8px}
+.cart-foot{border-top:1px solid #eee;padding:18px}
+.row{display:flex;justify-content:space-between;margin:7px 0;color:#555}
+.row.total{color:#232933;font-weight:900;font-size:18px}
+.cart-foot .btn{width:100%;margin-top:10px}
+.empty{text-align:center;color:#999;padding:60px 10px}.empty b{font-size:52px;display:block}
+.modal{position:fixed;inset:0;z-index:110;display:none;place-items:center;padding:16px;background:rgba(0,0,0,.5)}
+.modal.open{display:grid}
+.modal-box{background:#fff;border-radius:16px;width:min(460px,100%);max-height:92dvh;overflow:auto;padding:26px;position:relative}
+.modal-box.wide{width:min(860px,100%)}
+.modal-box .close{position:absolute;top:14px;left:14px}
+.tabs{display:flex;gap:8px;margin:16px 0}
+.tabs button{flex:1;border:0;background:#f5f5f5;border-radius:8px;padding:11px;font-weight:800}
+.tabs button.active{background:#6f3d1d;color:#fff}
+.field{margin:13px 0}.field label{display:block;font-size:14px;font-weight:700;margin-bottom:5px}
+.field input,.field textarea{width:100%;border:1px solid #d8d8da;border-radius:8px;padding:12px;outline:0}
+.field input:focus,.field textarea:focus{border-color:#6f3d1d}
+.note{background:#fff8ec;border:1px solid #f0dcc7;border-radius:9px;padding:11px;font-size:13px;color:#7a5b42}
+.quick{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.quick img{width:100%;height:100%;min-height:340px;object-fit:cover;border-radius:13px}
+.toast{position:fixed;bottom:24px;right:50%;transform:translate(50%,90px);background:#232933;color:#fff;padding:13px 22px;border-radius:10px;z-index:130;transition:.25s;box-shadow:0 8px 24px rgba(0,0,0,.25);max-width:92vw;text-align:center}
+.toast.show{transform:translate(50%,0)}
+@media(max-width:980px){.hero{grid-template-columns:1fr}.side-banners{grid-template-columns:1fr 1fr}.product-row,.grid{grid-template-columns:repeat(2,1fr)}.services{grid-template-columns:repeat(3,1fr)}.footer-grid{grid-template-columns:1fr 1fr}.search{display:none}.head{justify-content:space-between}}
+@media(max-width:560px){.product-row,.grid{grid-template-columns:1fr 1fr;gap:9px}.card{padding:9px}.card img{height:150px}.card h3{font-size:14px;min-height:64px}.price{font-size:16px}.services{grid-template-columns:repeat(2,1fr)}.side-banners{grid-template-columns:1fr}.quick{grid-template-columns:1fr}.logo{font-size:22px}.account-btn{padding:9px}.b2b{flex-direction:column;align-items:flex-start}.banner{padding:28px;min-height:280px}}
+</style>
+</head>
+<body>
+<div class="topbar">ارسال به سراسر کشور • بسته‌بندی ضدضربه • امکان حکاکی اسم و لوگو</div>
+<header>
+  <div class="container head">
+    <a class="logo" href="#"><span class="logo-mark">ک</span><span>چوب کاوه<small>Wood Kave</small></span></a>
+    <label class="search">🔍<input id="searchInput" type="search" placeholder="جست‌وجو در محصولات چوب کاوه"></label>
+    <div class="head-actions">
+      <button class="account-btn" id="accountBtn">👤 ورود | ثبت‌نام</button>
+      <button class="cart-btn" id="cartBtn" aria-label="سبد خرید">🛒<span class="cart-count" id="cartCount">۰</span></button>
+    </div>
+  </div>
+  <nav><div class="container nav">
+    <a href="#products">☰ دسته‌بندی کالاها</a><a class="hot" href="#offers">٪ پیشنهاد شگفت‌انگیز</a>
+    <a href="#products">اردوخوری</a><a href="#products">ظرف سرو</a><a href="#b2b">سفارش سازمانی</a>
+    <a href="#footer">درباره چوب کاوه</a><a href="#footer">پشتیبانی</a>
+  </div></nav>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <div class="banner">
+      <span>دست‌ساز • طبیعی • ماندگار</span>
+      <h1>گرمای چوب،<br>روی میز زندگی شما</h1>
+      <p>اردوخوری و ظروف چوبی دست‌ساز چوب کاوه؛ هر قطعه با رگه و نقش منحصربه‌فرد خودش.</p>
+      <div><a class="btn" href="#offers">مشاهده پیشنهادها</a></div>
+    </div>
+    <div class="side-banners">
+      <div class="side"><h3>ست هدیه چوبی</h3><p>برای خانه‌نو، عروسی و هدیه سازمانی</p></div>
+      <div class="side"><h3>حکاکی اختصاصی</h3><p>اسم، پیام یا لوگوی برند شما روی چوب</p></div>
+    </div>
+  </section>
+
+  <section class="services">
+    <div class="service"><b>🚚</b>ارسال سراسری</div>
+    <div class="service"><b>📦</b>بسته‌بندی ضدضربه</div>
+    <div class="service"><b>🪵</b>چوب طبیعی دست‌ساز</div>
+    <div class="service"><b>✍️</b>حکاکی شخصی</div>
+    <div class="service"><b>🏢</b>سفارش سازمانی</div>
+  </section>
+
+  <section class="cats" id="cats"></section>
+
+  <section class="offers" id="offers">
+    <div class="offers-head"><h2>پیشنهاد شگفت‌انگیز</h2><span class="timer" id="timer">--:--:--</span></div>
+    <div class="product-row" id="offerGrid"></div>
+  </section>
+
+  <section class="section" id="products">
+    <div class="section-head">
+      <h2>محصولات چوب کاوه</h2>
+      <select class="sort" id="sortSelect" aria-label="مرتب‌سازی">
+        <option value="popular">محبوب‌ترین</option>
+        <option value="cheap">ارزان‌ترین</option>
+        <option value="expensive">گران‌ترین</option>
+        <option value="discount">بیشترین تخفیف</option>
+      </select>
+    </div>
+    <div class="grid" id="productGrid"></div>
+    <p id="noResult" class="empty" hidden>محصولی با این جست‌وجو پیدا نشد.</p>
+  </section>
+
+  <section class="b2b" id="b2b">
+    <div><h2>سفارش سازمانی و ست هدیه</h2><p>برای کافه، رستوران، هتل و سازمان‌ها با حک لوگو و بسته‌بندی اختصاصی.</p></div>
+    <button class="btn light" onclick="toast('درخواست سفارش سازمانی به‌زودی فعال می‌شود')">درخواست مشاوره</button>
+  </section>
+</main>
+
+<footer id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><h4>چوب کاوه</h4><p>مصنوعات و ظروف چوبی دست‌ساز برای خانه، هدیه و کسب‌وکار.</p></div>
+      <div><h4>خرید</h4><a href="#products">همه محصولات</a><a href="#offers">پیشنهاد شگفت‌انگیز</a><a href="#b2b">سفارش سازمانی</a></div>
+      <div><h4>خدمات مشتریان</h4><a href="#">رویه ارسال</a><a href="#">رویه بازگشت</a><a href="#">پرسش‌های متداول</a></div>
+      <div><h4>حساب کاربری</h4><a href="#" onclick="openAccount(event)">ورود به حساب</a><a href="#" onclick="openCart(event)">سبد خرید</a></div>
+    </div>
+    <div class="copy">© چوب کاوه — نسخه پیش‌نمایش فروشگاه روی GitHub Pages</div>
+  </div>
+</footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="cartDrawer" aria-label="سبد خرید">
+  <div class="drawer-head"><h3>سبد خرید شما</h3><button class="close" onclick="closeAll()">×</button></div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-foot" id="cartFoot"></div>
+</aside>
+
+<div class="modal" id="accountModal">
+  <div class="modal-box">
+    <button class="close" onclick="closeAll()">×</button>
+    <h2 style="margin:0">حساب کاربری چوب کاوه</h2>
+    <div id="accountBody"></div>
+  </div>
+</div>
+
+<div class="modal" id="quickModal">
+  <div class="modal-box wide">
+    <button class="close" onclick="closeAll()">×</button>
+    <div id="quickBody"></div>
+  </div>
+</div>
+
+<div class="modal" id="checkoutModal">
+  <div class="modal-box">
+    <button class="close" onclick="closeAll()">×</button>
+    <h2 style="margin-top:0">ثبت سفارش</h2>
+    <div id="checkoutBody"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const products=[
+ {id:'WK-001',name:'اردوخوری سه‌خانه «موج کاوه»',en:'Kaveh Wave',price:29000000,old:36000000,img:'assets/kaveh-wave.jpg',rate:'۴.۹',cat:'اردوخوری',desc:'اردوخوری سه‌خانه دست‌ساز با فرم موج‌دار و رگه طبیعی چوب؛ مناسب آجیل، خشکبار و پذیرایی.'},
+ {id:'WK-002',name:'اردوخوری پنج‌خانه «پنج‌خوان کاوه»',en:'Kaveh Fivefold',price:34000000,old:42000000,img:'assets/kaveh-fivefold.jpg',rate:'۴.۸',cat:'اردوخوری',desc:'اردوخوری پنج‌خانه برای سرو هم‌زمان چند خوراکی؛ انتخابی کاربردی برای مهمانی و سفره ایرانی.'},
+ {id:'WK-003',name:'اردوخوری پنج‌کاسه «پنج چشمه»',en:'Five Springs',price:32000000,old:39000000,img:'assets/five-springs.jpg',rate:'۴.۹',cat:'ظرف سرو',desc:'پنج کاسه چوبی در یک قطعه دست‌ساز؛ مناسب آجیل، تنقلات و ست هدیه.'},
+ {id:'WK-004',name:'ظرف بیضی منبت‌کاری «برگ کاوه»',en:'Kaveh Leaf',price:24000000,old:30000000,img:'assets/kaveh-leaf.jpg',rate:'۴.۷',cat:'ظرف سرو',desc:'ظرف بیضی با نقش برگ و پرداخت دست‌ساز؛ مناسب سرو شیرینی، میوه و دکور میز.'}
+];
+const fa=n=>Number(n).toLocaleString('fa-IR');
+const money=n=>fa(n)+' ریال';
+let cart=JSON.parse(localStorage.getItem('woodkave_cart')||'{}');
+let user=JSON.parse(localStorage.getItem('woodkave_user')||'null');
+let accountMode='login';
+
+function discount(p){return Math.round((1-p.price/p.old)*100)}
+function card(p){
+ return `<article class="card">
+  <span class="badge">٪${fa(discount(p))}</span>
+  <img src="${p.img}" alt="${p.name}" onclick="quickView('${p.id}')" style="cursor:pointer">
+  <h3>${p.name}</h3><div class="en">${p.en} • ${p.id}</div>
+  <div class="rate">★ ${p.rate} <span style="color:#999">(امتیاز خریداران)</span></div>
+  <div class="old">${fa(p.old)}</div>
+  <div class="price">${fa(p.price)} <small>ریال</small></div>
+  <div class="toman">معادل ${fa(p.price/10)} تومان</div>
+  <button class="btn brown" onclick="addToCart('${p.id}')">افزودن به سبد خرید</button>
+ </article>`;
+}
+function renderProducts(){
+ const q=document.getElementById('searchInput').value.trim();
+ const sort=document.getElementById('sortSelect').value;
+ let list=products.filter(p=>(p.name+p.en+p.cat).includes(q));
+ if(sort==='cheap')list.sort((a,b)=>a.price-b.price);
+ if(sort==='expensive')list.sort((a,b)=>b.price-a.price);
+ if(sort==='discount')list.sort((a,b)=>discount(b)-discount(a));
+ document.getElementById('productGrid').innerHTML=list.map(card).join('');
+ document.getElementById('noResult').hidden=list.length>0;
+}
+function renderOffers(){document.getElementById('offerGrid').innerHTML=products.map(card).join('')}
+function renderCats(){
+ const cats=[['اردوخوری',products[0].img],['ظرف سرو',products[2].img],['ست هدیه',products[1].img],['حکاکی اختصاصی',products[3].img]];
+ document.getElementById('cats').innerHTML=cats.map(c=>`<a class="cat" href="#products"><img src="${c[1]}" alt="${c[0]}">${c[0]}</a>`).join('');
+}
+function saveCart(){localStorage.setItem('woodkave_cart',JSON.stringify(cart));renderCart()}
+function addToCart(id){cart[id]=(cart[id]||0)+1;saveCart();toast('محصول به سبد خرید اضافه شد');openCart()}
+function changeQty(id,d){cart[id]=(cart[id]||0)+d;if(cart[id]<=0)delete cart[id];saveCart()}
+function removeItem(id){delete cart[id];saveCart()}
+function cartTotals(){
+ let count=0,total=0,oldTotal=0;
+ for(const [id,qty] of Object.entries(cart)){
+  const p=products.find(x=>x.id===id);if(!p)continue;
+  count+=qty;total+=p.price*qty;oldTotal+=p.old*qty;
+ }
+ const shipping=total===0?0:(total>=50000000?0:1200000);
+ return {count,total,oldTotal,shipping,final:total+shipping,profit:oldTotal-total};
+}
+function renderCart(){
+ const t=cartTotals();
+ document.getElementById('cartCount').textContent=fa(t.count);
+ const box=document.getElementById('cartItems'),foot=document.getElementById('cartFoot');
+ if(t.count===0){
+  box.innerHTML='<div class="empty"><b>🛒</b>سبد خرید شما خالی است.</div>';foot.innerHTML='';return;
+ }
+ box.innerHTML=Object.entries(cart).map(([id,qty])=>{
+  const p=products.find(x=>x.id===id);
+  return `<div class="cart-item"><img src="${p.img}" alt="${p.name}"><div>
+   <h4>${p.name}</h4><div>${money(p.price)}</div>
+   <span class="qty"><button onclick="changeQty('${id}',1)">+</button>${fa(qty)}<button onclick="changeQty('${id}',-1)">−</button></span>
+   <button class="remove" onclick="removeItem('${id}')">حذف</button>
+  </div></div>`;
+ }).join('');
+ foot.innerHTML=`
+  <div class="row"><span>قیمت کالاها</span><span>${money(t.total)}</span></div>
+  <div class="row"><span>سود شما از خرید</span><span style="color:#ef4056">${money(t.profit)}</span></div>
+  <div class="row"><span>هزینه ارسال</span><span>${t.shipping?money(t.shipping):'رایگان'}</span></div>
+  <div class="row total"><span>مبلغ قابل پرداخت</span><span>${money(t.final)}</span></div>
+  <button class="btn" onclick="openCheckout()">ادامه و ثبت سفارش</button>`;
+}
+function openCart(e){if(e)e.preventDefault();renderCart();document.getElementById('overlay').classList.add('open');document.getElementById('cartDrawer').classList.add('open')}
+function closeAll(){
+ document.getElementById('overlay').classList.remove('open');
+ document.getElementById('cartDrawer').classList.remove('open');
+ document.querySelectorAll('.modal').forEach(m=>m.classList.remove('open'));
+}
+function quickView(id){
+ const p=products.find(x=>x.id===id);
+ document.getElementById('quickBody').innerHTML=`<div class="quick">
+  <img src="${p.img}" alt="${p.name}">
+  <div><small>${p.cat} • کد ${p.id}</small><h2>${p.name}</h2><div class="en">${p.en}</div>
+  <div class="rate">★ ${p.rate}</div><p>${p.desc}</p>
+  <p>✓ دست‌ساز و دارای رگه طبیعی منحصربه‌فرد<br>✓ امکان حکاکی اسم و لوگو<br>✓ بسته‌بندی ضدضربه</p>
+  <div class="old">${fa(p.old)} ریال</div>
+  <div class="price" style="justify-content:flex-start">${fa(p.price)} <small>ریال</small></div>
+  <div class="toman" style="text-align:right">معادل ${fa(p.price/10)} تومان</div>
+  <button class="btn" style="width:100%" onclick="closeAll();addToCart('${p.id}')">افزودن به سبد خرید</button></div></div>`;
+ document.getElementById('quickModal').classList.add('open');
+}
+function renderAccount(){
+ const btn=document.getElementById('accountBtn'),body=document.getElementById('accountBody');
+ btn.textContent=user?('👤 '+user.name):'👤 ورود | ثبت‌نام';
+ if(user){
+  body.innerHTML=`<div class="note">خوش آمدید، <b>${user.name}</b><br>شماره موبایل: ${user.phone}</div>
+  <div class="row"><span>سفارش‌های من</span><span>${fa((JSON.parse(localStorage.getItem('woodkave_orders')||'[]')).length)} سفارش</span></div>
+  <div class="row"><span>سبد خرید</span><span>${fa(cartTotals().count)} کالا</span></div>
+  <button class="btn brown" style="width:100%;margin:12px 0" onclick="closeAll();openCart()">مشاهده سبد خرید</button>
+  <button class="btn" style="width:100%" onclick="logout()">خروج از حساب</button>`;
+  return;
+ }
+ body.innerHTML=`
+  <div class="tabs">
+   <button class="${accountMode==='login'?'active':''}" onclick="setAccountMode('login')">ورود</button>
+   <button class="${accountMode==='register'?'active':''}" onclick="setAccountMode('register')">ثبت‌نام</button>
+  </div>
+  ${accountMode==='register'?'<div class="field"><label>نام و نام خانوادگی</label><input id="accName" placeholder="مثلاً علی رضایی"></div>':''}
+  <div class="field"><label>شماره موبایل</label><input id="accPhone" inputmode="tel" placeholder="09xxxxxxxxx"></div>
+  <div class="field"><label>رمز عبور</label><input id="accPass" type="password" placeholder="حداقل ۶ نویسه"></div>
+  <button class="btn" style="width:100%" onclick="submitAccount()">${accountMode==='login'?'ورود':'ساخت حساب'}</button>
+  <p class="note" style="margin-top:14px">نسخه پیش‌نمایش روی GitHub Pages است؛ حساب فعلاً فقط روی همین مرورگر ذخیره می‌شود و پرداخت آنلاین فعال نیست.</p>`;
+}
+function setAccountMode(m){accountMode=m;renderAccount()}
+function submitAccount(){
+ const phone=document.getElementById('accPhone').value.trim();
+ const pass=document.getElementById('accPass').value;
+ const nameEl=document.getElementById('accName');
+ const name=nameEl?nameEl.value.trim():'کاربر چوب کاوه';
+ if(!/^09\d{9}$/.test(phone)){toast('شماره موبایل را درست وارد کنید');return}
+ if(pass.length<6){toast('رمز عبور باید حداقل ۶ نویسه باشد');return}
+ if(accountMode==='register'&&name.length<3){toast('نام را وارد کنید');return}
+ const saved=JSON.parse(localStorage.getItem('woodkave_account')||'null');
+ if(accountMode==='login'&&saved&&(saved.phone!==phone||saved.pass!==pass)){toast('شماره یا رمز عبور درست نیست');return}
+ const account=saved&&accountMode==='login'?saved:{name,phone,pass};
+ localStorage.setItem('woodkave_account',JSON.stringify(account));
+ user={name:account.name,phone:account.phone};
+ localStorage.setItem('woodkave_user',JSON.stringify(user));
+ renderAccount();toast('وارد حساب کاربری شدید');
+}
+function logout(){user=null;localStorage.removeItem('woodkave_user');renderAccount();toast('از حساب خارج شدید')}
+function openAccount(e){if(e)e.preventDefault();renderAccount();document.getElementById('accountModal').classList.add('open')}
+function openCheckout(){
+ if(!user){closeAll();openAccount();toast('برای ثبت سفارش اول وارد حساب شوید');return}
+ const t=cartTotals();
+ document.getElementById('checkoutBody').innerHTML=`
+  <div class="row"><span>خریدار</span><span>${user.name}</span></div>
+  <div class="row"><span>موبایل</span><span>${user.phone}</span></div>
+  <div class="row total"><span>مبلغ سفارش</span><span>${money(t.final)}</span></div>
+  <div class="field"><label>شهر</label><input id="ordCity" placeholder="شهر مقصد"></div>
+  <div class="field"><label>نشانی کامل</label><textarea id="ordAddress" rows="3" placeholder="خیابان، پلاک، واحد"></textarea></div>
+  <button class="btn" style="width:100%" onclick="submitOrder()">ثبت نهایی سفارش</button>
+  <p class="note" style="margin-top:12px">پرداخت آنلاین هنوز فعال نیست؛ سفارش در همین مرورگر ثبت می‌شود تا بعداً به ووکامرس منتقل شود.</p>`;
+ closeAll();document.getElementById('checkoutModal').classList.add('open');
+}
+function submitOrder(){
+ const city=document.getElementById('ordCity').value.trim();
+ const address=document.getElementById('ordAddress').value.trim();
+ if(!city||!address){toast('شهر و نشانی را کامل وارد کنید');return}
+ const orders=JSON.parse(localStorage.getItem('woodkave_orders')||'[]');
+ const order={code:'WK-'+Date.now().toString().slice(-6),items:{...cart},total:cartTotals().final,city,address,date:new Date().toISOString()};
+ orders.push(order);localStorage.setItem('woodkave_orders',JSON.stringify(orders));
+ cart={};saveCart();closeAll();toast('سفارش شما ثبت شد؛ کد سفارش: '+order.code);
+}
+let toastTimer;
+function toast(msg){
+ const el=document.getElementById('toast');el.textContent=msg;el.classList.add('show');
+ clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),3200);
+}
+function tickTimer(){
+ const now=new Date(),end=new Date(now);end.setHours(23,59,59,999);
+ let s=Math.max(0,Math.floor((end-now)/1000));
+ const h=String(Math.floor(s/3600)).padStart(2,'0'),m=String(Math.floor(s%3600/60)).padStart(2,'0'),sec=String(s%60).padStart(2,'0');
+ document.getElementById('timer').textContent=fa(h)+':'+fa(m)+':'+fa(sec);
+}
+document.getElementById('cartBtn').onclick=()=>openCart();
+document.getElementById('accountBtn').onclick=()=>openAccount();
+document.getElementById('overlay').onclick=closeAll;
+document.getElementById('searchInput').addEventListener('input',renderProducts);
+document.getElementById('sortSelect').addEventListener('change',renderProducts);
+document.querySelectorAll('.modal').forEach(m=>m.addEventListener('click',e=>{if(e.target===m)closeAll()}));
+renderCats();renderOffers();renderProducts();renderCart();renderAccount();tickTimer();setInterval(tickTimer,1000);
+</script>
+</body>
+</html>
