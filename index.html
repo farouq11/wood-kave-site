@@ -178,7 +178,7 @@ footer h4{color:#232933;margin-top:0}footer a{display:block;margin:7px 0}
     <div class="footer-grid">
       <div><h4>چوب کاوه</h4><p>چوب کاوه ظروف و مصنوعات چوبی را با دست می‌سازد؛ برای سفره خانه، هدیه‌دادن و کسب‌وکارهایی که جزئیات برایشان مهم است.</p></div>
       <div><h4>خرید</h4><a href="#products">همه محصولات</a><a href="#offers">پیشنهاد شگفت‌انگیز</a><a href="#b2b">سفارش سازمانی</a></div>
-      <div><h4>تماس برای خرید</h4><a href="mailto:farouqmohmadi@gmail.com">ایمیل: farouqmohmadi@gmail.com</a><a href="#products">ثبت سفارش و پرداخت کریپتو (USDT)</a><p>برای خرید، محصول را به سبد اضافه کنید و در مرحله ثبت سفارش، سفارش را با ایمیل بفرستید؛ پرداخت با تتر (USDT) بعد از تأیید سفارش و موجودی انجام می‌شود.</p></div>
+      <div><h4>تماس برای خرید</h4><a href="mailto:farouqmohmadi@gmail.com">ایمیل: farouqmohmadi@gmail.com</a><a href="https://t.me/Farouq722" target="_blank" rel="noopener">تلگرام: @Farouq722</a><a href="#products">ثبت سفارش و پرداخت کریپتو (USDT)</a><p>برای خرید، محصول را به سبد اضافه کنید و در مرحله ثبت سفارش، سفارش را با ایمیل بفرستید؛ پرداخت با تتر (USDT) بعد از تأیید سفارش و موجودی انجام می‌شود.</p></div>
       <div><h4>حساب کاربری</h4><a href="#" onclick="openAccount(event)">ورود به حساب</a><a href="#" onclick="openCart(event)">سبد خرید</a></div>
     </div>
     <div class="copy">© چوب کاوه — Wood Kave</div>
@@ -369,12 +369,13 @@ function openCheckout(){
   <div class="field"><label>شماره موبایل</label><input id="ordPhone" inputmode="tel" placeholder="09xxxxxxxxx" value="${user?user.phone:''}"></div>
   <div class="field"><label>شهر</label><input id="ordCity" placeholder="شهر مقصد"></div>
   <div class="field"><label>نشانی کامل</label><textarea id="ordAddress" rows="3" placeholder="خیابان، پلاک، واحد"></textarea></div>
-  <div class="field"><label>روش پرداخت</label><select id="ordPay"><option value="کریپتو USDT">پرداخت کریپتو با تتر (USDT)</option><option value="هماهنگی با فروشنده">هماهنگی با فروشنده در ایمیل/تلگرام</option></select></div>
-  <button class="btn" style="width:100%" onclick="submitOrder()">ثبت سفارش و ارسال با ایمیل</button>
-  <p class="note" style="margin-top:12px">با زدن دکمه، برنامه ایمیل شما با متن آماده سفارش باز می‌شود؛ فقط ارسال را بزنید. اگر پرداخت کریپتو را انتخاب کرده‌اید، آدرس کیف پول تتر و مبلغ دقیق بعد از تأیید موجودی و هزینه ارسال برایتان فرستاده می‌شود؛ قبل از تأیید فروشنده هیچ مبلغی واریز نکنید.</p>`;
+  <div class="field"><label>روش پرداخت</label><select id="ordPay"><option value="کریپتو USDT">پرداخت کریپتو با تتر (USDT)</option><option value="هماهنگی با فروشنده">هماهنگی با فروشنده در ایمیل/تلگرام (@Farouq722)</option></select></div>
+  <button class="btn" style="width:100%" onclick="submitOrder('email')">ثبت سفارش و ارسال با ایمیل</button>
+  <button class="btn brown" style="width:100%;margin-top:9px" onclick="submitOrder('telegram')">ثبت سفارش و ارسال با تلگرام</button>
+  <p class="note" style="margin-top:12px">با ایمیل، برنامه ایمیل شما با متن آماده سفارش باز می‌شود و فقط ارسال را می‌زنید. با تلگرام، متن سفارش کپی و گفت‌وگو با @Farouq722 باز می‌شود؛ متن را همانجا بچسبانید و بفرستید. اگر پرداخت کریپتو را انتخاب کرده‌اید، آدرس کیف پول تتر و مبلغ دقیق بعد از تأیید موجودی و هزینه ارسال برایتان فرستاده می‌شود؛ قبل از تأیید فروشنده هیچ مبلغی واریز نکنید.</p>`;
  closeAll();document.getElementById('checkoutModal').classList.add('open');
 }
-function submitOrder(){
+function submitOrder(channel){
  const name=document.getElementById('ordName').value.trim();
  const phone=document.getElementById('ordPhone').value.trim();
  const city=document.getElementById('ordCity').value.trim();
@@ -389,8 +390,14 @@ function submitOrder(){
  localStorage.setItem('woodkave_orders',JSON.stringify(orders));
  const body='سفارش چوب کاوه '+code+'\n\n'+items+'\nمبلغ کالاها: '+money(total)+'\nروش پرداخت: '+pay+'\n\nخریدار: '+name+'\nموبایل: '+phone+'\nشهر: '+city+'\nنشانی: '+address;
  cart={};saveCart();closeAll();
- toast('سفارش '+code+' آماده ارسال با ایمیل شد');
- window.location.href='mailto:farouqmohmadi@gmail.com?subject='+encodeURIComponent('سفارش چوب کاوه '+code)+'&body='+encodeURIComponent(body);
+ if(channel==='telegram'){
+   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(body).catch(()=>{})}
+   toast('متن سفارش '+code+' کپی شد؛ در تلگرام بچسبانید و بفرستید');
+   window.open('https://t.me/Farouq722','_blank');
+ }else{
+   toast('سفارش '+code+' آماده ارسال با ایمیل شد');
+   window.location.href='mailto:farouqmohmadi@gmail.com?subject='+encodeURIComponent('سفارش چوب کاوه '+code)+'&body='+encodeURIComponent(body);
+ }
 }
 let toastTimer;
 function toast(msg){
