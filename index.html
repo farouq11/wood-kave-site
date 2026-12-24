@@ -169,7 +169,7 @@ footer h4{color:#232933;margin-top:0}footer a{display:block;margin:7px 0}
 
   <section class="b2b" id="b2b">
     <div><h2>برای کافه، رستوران و هدیه سازمانی</h2><p>ظرف سرو اختصاصی با حک لوگوی برندتان؛ برای میز کافه و رستوران، پذیرایی هتل و ست هدیه سازمانی. تعداد و طرح را با هم هماهنگ می‌کنیم.</p></div>
-    <button class="btn light" onclick="toast('درخواست سفارش سازمانی به‌زودی فعال می‌شود')">درخواست مشاوره</button>
+    <a class="btn light" href="mailto:farouqmohmadi@gmail.com?subject=%D8%B3%D9%81%D8%A7%D8%B1%D8%B4%20%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86%DB%8C%20%DA%86%D9%88%D8%A8%20%DA%A9%D8%A7%D9%88%D9%87">درخواست مشاوره با ایمیل</a>
   </section>
 </main>
 
@@ -178,10 +178,10 @@ footer h4{color:#232933;margin-top:0}footer a{display:block;margin:7px 0}
     <div class="footer-grid">
       <div><h4>چوب کاوه</h4><p>چوب کاوه ظروف و مصنوعات چوبی را با دست می‌سازد؛ برای سفره خانه، هدیه‌دادن و کسب‌وکارهایی که جزئیات برایشان مهم است.</p></div>
       <div><h4>خرید</h4><a href="#products">همه محصولات</a><a href="#offers">پیشنهاد شگفت‌انگیز</a><a href="#b2b">سفارش سازمانی</a></div>
-      <div><h4>خدمات مشتریان</h4><a href="#">رویه ارسال</a><a href="#">رویه بازگشت</a><a href="#">پرسش‌های متداول</a></div>
+      <div><h4>تماس برای خرید</h4><a href="mailto:farouqmohmadi@gmail.com">ایمیل: farouqmohmadi@gmail.com</a><a href="#products">ثبت سفارش و پرداخت کریپتو (USDT)</a><p>برای خرید، محصول را به سبد اضافه کنید و در مرحله ثبت سفارش، سفارش را با ایمیل بفرستید؛ پرداخت با تتر (USDT) بعد از تأیید سفارش و موجودی انجام می‌شود.</p></div>
       <div><h4>حساب کاربری</h4><a href="#" onclick="openAccount(event)">ورود به حساب</a><a href="#" onclick="openCart(event)">سبد خرید</a></div>
     </div>
-    <div class="copy">© چوب کاوه — نسخه پیش‌نمایش فروشگاه روی GitHub Pages</div>
+    <div class="copy">© چوب کاوه — Wood Kave</div>
   </div>
 </footer>
 
@@ -340,7 +340,7 @@ function renderAccount(){
   <div class="field"><label>شماره موبایل</label><input id="accPhone" inputmode="tel" placeholder="09xxxxxxxxx"></div>
   <div class="field"><label>رمز عبور</label><input id="accPass" type="password" placeholder="حداقل ۶ نویسه"></div>
   <button class="btn" style="width:100%" onclick="submitAccount()">${accountMode==='login'?'ورود':'ساخت حساب'}</button>
-  <p class="note" style="margin-top:14px">نسخه پیش‌نمایش روی GitHub Pages است؛ حساب فعلاً فقط روی همین مرورگر ذخیره می‌شود و پرداخت آنلاین فعال نیست.</p>`;
+  <p class="note" style="margin-top:14px">حساب کاربری فعلاً فقط روی همین مرورگر ذخیره می‌شود؛ برای خرید می‌توانید بدون حساب هم سفارش را با ایمیل ثبت کنید و با تتر (USDT) پرداخت کنید.</p>`;
 }
 function setAccountMode(m){accountMode=m;renderAccount()}
 function submitAccount(){
@@ -362,26 +362,35 @@ function submitAccount(){
 function logout(){user=null;localStorage.removeItem('woodkave_user');renderAccount();toast('از حساب خارج شدید')}
 function openAccount(e){if(e)e.preventDefault();renderAccount();document.getElementById('accountModal').classList.add('open')}
 function openCheckout(){
- if(!user){closeAll();openAccount();toast('برای ثبت سفارش اول وارد حساب شوید');return}
  const t=cartTotals();
  document.getElementById('checkoutBody').innerHTML=`
-  <div class="row"><span>خریدار</span><span>${user.name}</span></div>
-  <div class="row"><span>موبایل</span><span>${user.phone}</span></div>
   <div class="row total"><span>مبلغ سفارش</span><span>${money(t.final)}</span></div>
+  <div class="field"><label>نام و نام خانوادگی</label><input id="ordName" placeholder="نام خریدار" value="${user?user.name:''}"></div>
+  <div class="field"><label>شماره موبایل</label><input id="ordPhone" inputmode="tel" placeholder="09xxxxxxxxx" value="${user?user.phone:''}"></div>
   <div class="field"><label>شهر</label><input id="ordCity" placeholder="شهر مقصد"></div>
   <div class="field"><label>نشانی کامل</label><textarea id="ordAddress" rows="3" placeholder="خیابان، پلاک، واحد"></textarea></div>
-  <button class="btn" style="width:100%" onclick="submitOrder()">ثبت نهایی سفارش</button>
-  <p class="note" style="margin-top:12px">پرداخت آنلاین هنوز فعال نیست؛ سفارش در همین مرورگر ثبت می‌شود تا بعداً به ووکامرس منتقل شود.</p>`;
+  <div class="field"><label>روش پرداخت</label><select id="ordPay"><option value="کریپتو USDT">پرداخت کریپتو با تتر (USDT)</option><option value="هماهنگی با فروشنده">هماهنگی با فروشنده در ایمیل/تلگرام</option></select></div>
+  <button class="btn" style="width:100%" onclick="submitOrder()">ثبت سفارش و ارسال با ایمیل</button>
+  <p class="note" style="margin-top:12px">با زدن دکمه، برنامه ایمیل شما با متن آماده سفارش باز می‌شود؛ فقط ارسال را بزنید. اگر پرداخت کریپتو را انتخاب کرده‌اید، آدرس کیف پول تتر و مبلغ دقیق بعد از تأیید موجودی و هزینه ارسال برایتان فرستاده می‌شود؛ قبل از تأیید فروشنده هیچ مبلغی واریز نکنید.</p>`;
  closeAll();document.getElementById('checkoutModal').classList.add('open');
 }
 function submitOrder(){
+ const name=document.getElementById('ordName').value.trim();
+ const phone=document.getElementById('ordPhone').value.trim();
  const city=document.getElementById('ordCity').value.trim();
  const address=document.getElementById('ordAddress').value.trim();
- if(!city||!address){toast('شهر و نشانی را کامل وارد کنید');return}
+ const pay=document.getElementById('ordPay').value;
+ if(!name||!/^09\d{9}$/.test(phone)||!city||!address){toast('نام، موبایل، شهر و نشانی را کامل وارد کنید');return}
+ const items=Object.entries(cart).map(([id,q])=>{const p=products.find(x=>x.id===id);return '- '+p.name+' ('+id+') × '+q+' = '+money(p.price*q)}).join('\n');
+ const code='WK-'+Date.now().toString().slice(-6);
+ const total=cartTotals().final;
  const orders=JSON.parse(localStorage.getItem('woodkave_orders')||'[]');
- const order={code:'WK-'+Date.now().toString().slice(-6),items:{...cart},total:cartTotals().final,city,address,date:new Date().toISOString()};
- orders.push(order);localStorage.setItem('woodkave_orders',JSON.stringify(orders));
- cart={};saveCart();closeAll();toast('سفارش شما ثبت شد؛ کد سفارش: '+order.code);
+ orders.push({code,items:{...cart},total,name,phone,city,address,pay,date:new Date().toISOString()});
+ localStorage.setItem('woodkave_orders',JSON.stringify(orders));
+ const body='سفارش چوب کاوه '+code+'\n\n'+items+'\nمبلغ کالاها: '+money(total)+'\nروش پرداخت: '+pay+'\n\nخریدار: '+name+'\nموبایل: '+phone+'\nشهر: '+city+'\nنشانی: '+address;
+ cart={};saveCart();closeAll();
+ toast('سفارش '+code+' آماده ارسال با ایمیل شد');
+ window.location.href='mailto:farouqmohmadi@gmail.com?subject='+encodeURIComponent('سفارش چوب کاوه '+code)+'&body='+encodeURIComponent(body);
 }
 let toastTimer;
 function toast(msg){
