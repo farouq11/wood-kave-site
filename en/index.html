@@ -208,7 +208,7 @@ function submitOrder(channel){
  const items=Object.entries(cart).map(([id,q])=>{const p=products.find(x=>x.id===id);return '- '+p.name+' ('+id+') x '+q+' = '+money(p.price*q)}).join('\n');
  const body='Wood Kave order '+code+'\n\n'+items+'\nSubtotal, excluding shipping: '+money(totals().total)+'\nPayment: '+pay+'\n\nName: '+name+'\nContact: '+contact+'\nCountry/City: '+city+'\nAddress: '+address;
  cart={};saveCart();closeAll();
- if(channel==='telegram'){if(navigator.clipboard)navigator.clipboard.writeText(body).catch(()=>{});toast('Order '+code+' copied; paste it in Telegram');window.open('https://t.me/share/url?url='+encodeURIComponent('https://wood-kave.go.altare.global/')+'&text='+encodeURIComponent(body),'_blank')}
+ if(channel==='telegram'){if(navigator.clipboard)navigator.clipboard.writeText(body).catch(()=>{});toast('Order '+code+' copied; paste it in Telegram');window.open('https://t.me/Farouq722?text='+encodeURIComponent(body),'_blank')}
  else{toast('Order '+code+' ready to send by email');window.location.href='mailto:farouqmohmadi@gmail.com?subject='+encodeURIComponent('Wood Kave order '+code)+'&body='+encodeURIComponent(body)}
 }
 let toastTimer;function toast(m){const e=document.getElementById('toast');e.textContent=m;e.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>e.classList.remove('show'),3200)}
