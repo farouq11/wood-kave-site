@@ -116,6 +116,8 @@ footer h4{color:#232933;margin-top:0}footer a{display:block;margin:7px 0}
 footer{background:repeating-linear-gradient(93deg,rgba(255,255,255,.045) 0 3px,transparent 3px 9px),linear-gradient(180deg,#6b3f1e,#3d2112);color:#f3e2c8;border-top:0}
 footer h4{color:#fff}footer a{color:#f3e2c8}footer a:hover{color:#fff}
 .copy{border-top:1px solid rgba(255,255,255,.18);color:#d8bd97}
+
+footer a{text-decoration:underline;text-underline-offset:3px;font-weight:700}
 </style>
 <link rel="canonical" href="https://wood-kave.go.altare.global/">
 <link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/">
@@ -397,7 +399,7 @@ function openCheckout(){
   <div class="field"><label>روش پرداخت</label><select id="ordPay"><option value="کریپتو USDT">پرداخت کریپتو با تتر (USDT)</option><option value="هماهنگی با فروشنده">هماهنگی با فروشنده در ایمیل/تلگرام (@Farouq722)</option></select></div>
   <button class="btn" style="width:100%" onclick="submitOrder('email')">ثبت سفارش و ارسال با ایمیل</button>
   <button class="btn brown" style="width:100%;margin-top:9px" onclick="submitOrder('telegram')">ثبت سفارش و ارسال با تلگرام</button>
-  <p class="note" style="margin-top:12px">با ایمیل، برنامه ایمیل شما با متن آماده سفارش باز می‌شود و فقط ارسال را می‌زنید. با تلگرام، متن سفارش کپی و گفت‌وگو با @Farouq722 باز می‌شود؛ متن را همانجا بچسبانید و بفرستید. اگر پرداخت کریپتو را انتخاب کرده‌اید: تتر (USDT) فقط روی شبکه BEP20 (BNB Chain) به این آدرس واریز می‌شود: <span dir="ltr" style="word-break:break-all">0x3e906Cbc7C4deCdcADe485619F1A67CaDdBf2F2F</span> <button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText('0x3e906Cbc7C4deCdcADe485619F1A67CaDdBf2F2F');toast('آدرس کیف پول کپی شد')">کپی آدرس</button><br>مبلغ دقیق تتر بعد از تأیید موجودی و هزینه ارسال اعلام می‌شود؛ قبل از تأیید فروشنده هیچ مبلغی واریز نکنید و شبکه دیگری انتخاب نکنید.</p>`;
+  <p class="note" style="margin-top:12px">با ایمیل، برنامه ایمیل شما با متن آماده سفارش باز می‌شود و فقط ارسال را می‌زنید. با تلگرام، تلگرام با متن آماده سفارش باز می‌شود؛ @Farouq722 را انتخاب کنید و ارسال را بزنید. اگر پرداخت کریپتو را انتخاب کرده‌اید: تتر (USDT) فقط روی شبکه BEP20 (BNB Chain) به این آدرس واریز می‌شود: <span dir="ltr" style="word-break:break-all">0x3e906Cbc7C4deCdcADe485619F1A67CaDdBf2F2F</span> <button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText('0x3e906Cbc7C4deCdcADe485619F1A67CaDdBf2F2F');toast('آدرس کیف پول کپی شد')">کپی آدرس</button><br>مبلغ دقیق تتر بعد از تأیید موجودی و هزینه ارسال اعلام می‌شود؛ قبل از تأیید فروشنده هیچ مبلغی واریز نکنید و شبکه دیگری انتخاب نکنید.</p>`;
  closeAll();document.getElementById('checkoutModal').classList.add('open');
 }
 function submitOrder(channel){
@@ -417,8 +419,8 @@ function submitOrder(channel){
  cart={};saveCart();closeAll();
  if(channel==='telegram'){
    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(body).catch(()=>{})}
-   toast('متن سفارش '+code+' کپی شد؛ در تلگرام بچسبانید و بفرستید');
-   window.open('https://t.me/Farouq722','_blank');
+   toast('تلگرام باز شد؛ @Farouq722 را انتخاب و ارسال کنید');
+   window.open('https://t.me/share/url?url='+encodeURIComponent('https://wood-kave.go.altare.global/')+'&text='+encodeURIComponent(body),'_blank');
  }else{
    toast('سفارش '+code+' آماده ارسال با ایمیل شد');
    window.location.href='mailto:farouqmohmadi@gmail.com?subject='+encodeURIComponent('سفارش چوب کاوه '+code)+'&body='+encodeURIComponent(body);

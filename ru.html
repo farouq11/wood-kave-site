@@ -130,6 +130,8 @@ body{direction:ltr;text-align:left}
 footer{background:repeating-linear-gradient(93deg,rgba(255,255,255,.045) 0 3px,transparent 3px 9px),linear-gradient(180deg,#6b3f1e,#3d2112);color:#f3e2c8;border-top:0}
 footer h4{color:#fff}footer a{color:#f3e2c8}footer a:hover{color:#fff}
 .copy{border-top:1px solid rgba(255,255,255,.18);color:#d8bd97}
+
+footer a{text-decoration:underline;text-underline-offset:3px;font-weight:700}
 </style>
 </head>
 <body>
@@ -206,7 +208,7 @@ function submitOrder(channel){
  const items=Object.entries(cart).map(([id,q])=>{const p=products.find(x=>x.id===id);return '- '+p.name+' ('+id+') x '+q+' = '+money(p.price*q)}).join('\n');
  const body='Заказ Wood Kave '+code+'\n\n'+items+'\nСумма без доставки: '+money(totals().total)+'\nОплата: '+pay+'\n\nИмя: '+name+'\nКонтакт: '+contact+'\nСтрана/город: '+city+'\nАдрес: '+address;
  cart={};saveCart();closeAll();
- if(channel==='telegram'){if(navigator.clipboard)navigator.clipboard.writeText(body).catch(()=>{});toast('Заказ '+code+' скопирован; вставьте его в Telegram');window.open('https://t.me/Farouq722','_blank')}
+ if(channel==='telegram'){if(navigator.clipboard)navigator.clipboard.writeText(body).catch(()=>{});toast('Заказ '+code+' скопирован; вставьте его в Telegram');window.open('https://t.me/share/url?url='+encodeURIComponent('https://wood-kave.go.altare.global/')+'&text='+encodeURIComponent(body),'_blank')}
  else{toast('Заказ '+code+' готов к отправке по электронной почте');window.location.href='mailto:farouqmohmadi@gmail.com?subject='+encodeURIComponent('Заказ Wood Kave '+code)+'&body='+encodeURIComponent(body)}
 }
 let toastTimer;function toast(m){const e=document.getElementById('toast');e.textContent=m;e.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>e.classList.remove('show'),3200)}
