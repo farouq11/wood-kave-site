@@ -195,6 +195,7 @@ function openCheckout(){
  <div class="field"><label>Страна / город</label><input id="ordCity" placeholder="Город и адрес доставки"></div>
  <div class="field"><label>Полный адрес</label><textarea id="ordAddress" rows="3"></textarea></div>
  <div class="field"><label>Оплата</label><select id="ordPay"><option>Криптовалюта USDT (BEP20)</option><option>Договориться с продавцом</option></select></div>
+ <div id="usdtBox" class="note" style="margin:4px 0 12px"><div>Адрес кошелька USDT (BSC / BEP20):</div><div dir="ltr" style="word-break:break-all;font-weight:700;margin:6px 0">0x3e906Cbc7C4deCdcADe485619F1A67CaDdBf2F2F</div><button type="button" class="btn brown" style="padding:7px 16px" onclick="navigator.clipboard&&navigator.clipboard.writeText('0x3e906Cbc7C4deCdcADe485619F1A67CaDdBf2F2F');toast('Адрес скопирован')">Копировать адрес</button><div class="field" style="margin-top:12px"><label>ID транзакции (TXID) — вставьте после оплаты</label><input id="ordTxid" dir="ltr" placeholder="0x..."></div></div>
  <button class="btn" style="width:100%" onclick="submitOrder('email')">Отправить заказ по электронной почте</button>
  <button class="btn brown" style="width:100%;margin-top:9px" onclick="submitOrder('telegram')">Отправить заказ в Telegram</button>
  <p class="note" style="margin-top:12px">USDT принимается только в сети BEP20 (BNB Chain): <span style="word-break:break-all">0x3e906Cbc7C4deCdcADe485619F1A67CaDdBf2F2F</span> <button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText('0x3e906Cbc7C4deCdcADe485619F1A67CaDdBf2F2F');toast('Адрес кошелька скопирован')">Копировать</button><br>Точная сумма в USDT подтверждается после проверки наличия и доставки. Не отправляйте оплату до подтверждения и не используйте другую сеть.</p>`;
@@ -206,7 +207,8 @@ function submitOrder(channel){
  if(!name||!contact||!city||!address){toast('Пожалуйста, заполните имя, контакт, город и адрес');return}
  const code='WK-'+Date.now().toString().slice(-6);
  const items=Object.entries(cart).map(([id,q])=>{const p=products.find(x=>x.id===id);return '- '+p.name+' ('+id+') x '+q+' = '+money(p.price*q)}).join('\n');
- const body='Заказ Wood Kave '+code+'\n\n'+items+'\nСумма без доставки: '+money(totals().total)+'\nОплата: '+pay+'\n\nИмя: '+name+'\nКонтакт: '+contact+'\nСтрана/город: '+city+'\nАдрес: '+address;
+ const txid=(document.getElementById('ordTxid')||{}).value?document.getElementById('ordTxid').value.trim():'';
+ const body='Заказ Wood Kave '+code+'\n\n'+items+'\nСумма без доставки: '+money(totals().total)+'\nОплата: '+pay+(txid?'\nTXID: '+txid:'')+'\n\nИмя: '+name+'\nКонтакт: '+contact+'\nСтрана/город: '+city+'\nАдрес: '+address;
  cart={};saveCart();closeAll();
  if(channel==='telegram'){if(navigator.clipboard)navigator.clipboard.writeText(body).catch(()=>{});toast('Заказ '+code+' скопирован; вставьте его в Telegram');window.open('https://t.me/Farouq722?text='+encodeURIComponent(body),'_blank')}
  else{toast('Заказ '+code+' готов к отправке по электронной почте');window.location.href='mailto:farouqmohmadi@gmail.com?subject='+encodeURIComponent('Заказ Wood Kave '+code)+'&body='+encodeURIComponent(body)}
@@ -245,4 +247,4 @@ renderCart();
 })();
 </script>
 <script data-goatcounter="https://woodkave.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-</body></html>
+<script>document.addEventListener('change',function(e){if(e.target&&e.target.id==='ordPay'){var b=document.getElementById('usdtBox');if(b)b.style.display=(/USDT|کریپتو|Crypto/i.test(e.target.value)?'block':'none')}})</script></body></html>

@@ -195,6 +195,7 @@ function openCheckout(){
  <div class="field"><label>Country / City</label><input id="ordCity" placeholder="Delivery city and address"></div>
  <div class="field"><label>Full address</label><textarea id="ordAddress" rows="3"></textarea></div>
  <div class="field"><label>Payment</label><select id="ordPay"><option>Crypto USDT (BEP20)</option><option>Arrange with seller</option></select></div>
+ <div id="usdtBox" class="note" style="margin:4px 0 12px"><div>USDT wallet address (BSC / BEP20):</div><div dir="ltr" style="word-break:break-all;font-weight:700;margin:6px 0">0x3e906Cbc7C4deCdcADe485619F1A67CaDdBf2F2F</div><button type="button" class="btn brown" style="padding:7px 16px" onclick="navigator.clipboard&&navigator.clipboard.writeText('0x3e906Cbc7C4deCdcADe485619F1A67CaDdBf2F2F');toast('Wallet address copied')">Copy wallet address</button><div class="field" style="margin-top:12px"><label>Transaction ID (TXID) — paste after paying</label><input id="ordTxid" dir="ltr" placeholder="0x..."></div></div>
  <button class="btn" style="width:100%" onclick="submitOrder('email')">Send order by email</button>
  <button class="btn brown" style="width:100%;margin-top:9px" onclick="submitOrder('telegram')">Send order via Telegram</button>
  <p class="note" style="margin-top:12px">USDT is accepted on BEP20 (BNB Chain) only: <span style="word-break:break-all">0x3e906Cbc7C4deCdcADe485619F1A67CaDdBf2F2F</span> <button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText('0x3e906Cbc7C4deCdcADe485619F1A67CaDdBf2F2F');toast('Wallet address copied')">Copy</button><br>The exact USDT amount is confirmed after stock and shipping are checked. Do not send payment before confirmation, and do not use another network.</p>`;
@@ -206,7 +207,8 @@ function submitOrder(channel){
  if(!name||!contact||!city||!address){toast('Please complete name, contact, city and address');return}
  const code='WK-'+Date.now().toString().slice(-6);
  const items=Object.entries(cart).map(([id,q])=>{const p=products.find(x=>x.id===id);return '- '+p.name+' ('+id+') x '+q+' = '+money(p.price*q)}).join('\n');
- const body='Wood Kave order '+code+'\n\n'+items+'\nSubtotal, excluding shipping: '+money(totals().total)+'\nPayment: '+pay+'\n\nName: '+name+'\nContact: '+contact+'\nCountry/City: '+city+'\nAddress: '+address;
+ const txid=(document.getElementById('ordTxid')||{}).value?document.getElementById('ordTxid').value.trim():'';
+ const body='Wood Kave order '+code+'\n\n'+items+'\nSubtotal, excluding shipping: '+money(totals().total)+'\nPayment: '+pay+(txid?'\nTXID: '+txid:'')+'\n\nName: '+name+'\nContact: '+contact+'\nCountry/City: '+city+'\nAddress: '+address;
  cart={};saveCart();closeAll();
  if(channel==='telegram'){if(navigator.clipboard)navigator.clipboard.writeText(body).catch(()=>{});toast('Order '+code+' copied; paste it in Telegram');window.open('https://t.me/Farouq722?text='+encodeURIComponent(body),'_blank')}
  else{toast('Order '+code+' ready to send by email');window.location.href='mailto:farouqmohmadi@gmail.com?subject='+encodeURIComponent('Wood Kave order '+code)+'&body='+encodeURIComponent(body)}
@@ -245,4 +247,4 @@ renderCart();
 })();
 </script>
 <script data-goatcounter="https://woodkave.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-</body></html>
+<script>document.addEventListener('change',function(e){if(e.target&&e.target.id==='ordPay'){var b=document.getElementById('usdtBox');if(b)b.style.display=(/USDT|کریپتو|Crypto/i.test(e.target.value)?'block':'none')}})</script></body></html>
