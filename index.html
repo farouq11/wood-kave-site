@@ -435,5 +435,33 @@ document.getElementById('sortSelect').addEventListener('change',renderProducts);
 document.querySelectorAll('.modal').forEach(m=>m.addEventListener('click',e=>{if(e.target===m)closeAll()}));
 renderCats();renderOffers();renderProducts();renderCart();renderAccount();tickTimer();setInterval(tickTimer,1000);
 </script>
+<script>
+(function(){
+  function sendEvent(name,title){
+    var tries=0;
+    var timer=setInterval(function(){
+      tries++;
+      if(window.goatcounter && window.goatcounter.count){
+        clearInterval(timer);
+        window.goatcounter.count({path:name,title:title,event:true,no_session:true});
+      }else if(tries>=30){
+        clearInterval(timer);
+      }
+    },100);
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('a,button');
+    if(!el)return;
+    var onclick=el.getAttribute('onclick')||'';
+    var href=el.getAttribute('href')||'';
+    if(onclick.indexOf('addToCart')!==-1)sendEvent('add-to-cart','Add to cart');
+    else if(onclick.indexOf("submitOrder('telegram')")!==-1)sendEvent('order-telegram','Order by Telegram');
+    else if(onclick.indexOf("submitOrder('email')")!==-1)sendEvent('order-email','Order by email');
+    else if(href.indexOf('t.me/Farouq722')!==-1)sendEvent('telegram-click','Telegram click');
+    else if(href.indexOf('mailto:')===0)sendEvent('email-click','Email click');
+  },true);
+})();
+</script>
+<script data-goatcounter="https://woodkave.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
