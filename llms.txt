@@ -5,6 +5,7 @@
 ## Pages
 - [Persian store](https://wood-kave.go.altare.global/): Full catalog in Persian, prices in Iranian rial.
 - [English store](https://wood-kave.go.altare.global/en/): Full catalog in English, USD guide prices excluding shipping.
+- [Russian store](https://wood-kave.go.altare.global/ru/): Full catalog in Russian, USD guide prices excluding shipping.
 
 ## Products (USD guide prices, excluding shipping)
 - Kaveh Wave — Three-Section Wooden Serving Bowl: $69
