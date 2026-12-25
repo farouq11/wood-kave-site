@@ -117,13 +117,17 @@ footer h4{color:#232933;margin-top:0}footer a{display:block;margin:7px 0}
 @media(max-width:560px){.product-row,.grid{grid-template-columns:1fr 1fr;gap:9px}.card{padding:9px}.card img{height:150px}.card h3{font-size:14px;min-height:64px}.price{font-size:16px}.services{grid-template-columns:repeat(2,1fr)}.side-banners{grid-template-columns:1fr}.quick{grid-template-columns:1fr}.logo{font-size:22px}.account-btn{padding:9px}.b2b{flex-direction:column;align-items:flex-start}.banner{padding:28px;min-height:280px}}
 
 body{direction:ltr;text-align:left}
+
+.lang-switch{display:inline-flex;border:1px solid #d8c3ae;border-radius:999px;overflow:hidden;background:#fff}
+.lang-switch a{padding:7px 13px;font-size:13px;font-weight:700;color:#7a5c3e;text-decoration:none}
+.lang-switch a.active{background:#7a4a21;color:#fff}
 </style>
 </head>
 <body>
 <div class="topbar">Handmade from natural wood • Single, gift and corporate orders</div>
 <header><div class="container head">
 <a class="logo" href="en/"><span class="logo-mark">K</span><span>Wood Kave<small>Handmade woodenware</small></span></a>
-<div class="head-actions"><a class="account-btn" href="index.html">فارسی</a>
+<div class="head-actions"><span class="lang-switch" aria-label="Language"><a href="index.html" class="" onclick="localStorage.setItem('woodkave_lang','fa')">فارسی</a><a href="en/" class="active" onclick="localStorage.setItem('woodkave_lang','en')">EN</a></span><span class="lang-switch" aria-label="Language"><a href="index.html" class="" onclick="localStorage.setItem('woodkave_lang','fa')">فارسی</a><a href="en/" class="active" onclick="localStorage.setItem('woodkave_lang','en')">EN</a></span>
 <button class="cart-btn" id="cartBtn" aria-label="Cart">🧺<span class="cart-count" id="cartCount">0</span></button></div>
 </div>
 <nav><div class="container nav"><a href="en/">Home</a><a href="#products">Products</a><a href="#b2b">Corporate orders</a><a href="#footer">Contact</a></div></nav>
