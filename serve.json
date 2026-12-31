@@ -15,6 +15,294 @@
     {
       "source": "ru/",
       "destination": "/ru/index.html"
+    },
+    {
+      "source": "products/wk-001",
+      "destination": "/products/wk-001/index.html"
+    },
+    {
+      "source": "products/wk-001/",
+      "destination": "/products/wk-001/index.html"
+    },
+    {
+      "source": "products/wk-002",
+      "destination": "/products/wk-002/index.html"
+    },
+    {
+      "source": "products/wk-002/",
+      "destination": "/products/wk-002/index.html"
+    },
+    {
+      "source": "products/wk-003",
+      "destination": "/products/wk-003/index.html"
+    },
+    {
+      "source": "products/wk-003/",
+      "destination": "/products/wk-003/index.html"
+    },
+    {
+      "source": "products/wk-004",
+      "destination": "/products/wk-004/index.html"
+    },
+    {
+      "source": "products/wk-004/",
+      "destination": "/products/wk-004/index.html"
+    },
+    {
+      "source": "products/wk-005",
+      "destination": "/products/wk-005/index.html"
+    },
+    {
+      "source": "products/wk-005/",
+      "destination": "/products/wk-005/index.html"
+    },
+    {
+      "source": "products/wk-006",
+      "destination": "/products/wk-006/index.html"
+    },
+    {
+      "source": "products/wk-006/",
+      "destination": "/products/wk-006/index.html"
+    },
+    {
+      "source": "products/wk-007",
+      "destination": "/products/wk-007/index.html"
+    },
+    {
+      "source": "products/wk-007/",
+      "destination": "/products/wk-007/index.html"
+    },
+    {
+      "source": "products/wk-008",
+      "destination": "/products/wk-008/index.html"
+    },
+    {
+      "source": "products/wk-008/",
+      "destination": "/products/wk-008/index.html"
+    },
+    {
+      "source": "products/wk-009",
+      "destination": "/products/wk-009/index.html"
+    },
+    {
+      "source": "products/wk-009/",
+      "destination": "/products/wk-009/index.html"
+    },
+    {
+      "source": "products/wk-010",
+      "destination": "/products/wk-010/index.html"
+    },
+    {
+      "source": "products/wk-010/",
+      "destination": "/products/wk-010/index.html"
+    },
+    {
+      "source": "products/wk-011",
+      "destination": "/products/wk-011/index.html"
+    },
+    {
+      "source": "products/wk-011/",
+      "destination": "/products/wk-011/index.html"
+    },
+    {
+      "source": "products/wk-012",
+      "destination": "/products/wk-012/index.html"
+    },
+    {
+      "source": "products/wk-012/",
+      "destination": "/products/wk-012/index.html"
+    },
+    {
+      "source": "en/products/wk-001",
+      "destination": "/en/products/wk-001/index.html"
+    },
+    {
+      "source": "en/products/wk-001/",
+      "destination": "/en/products/wk-001/index.html"
+    },
+    {
+      "source": "en/products/wk-002",
+      "destination": "/en/products/wk-002/index.html"
+    },
+    {
+      "source": "en/products/wk-002/",
+      "destination": "/en/products/wk-002/index.html"
+    },
+    {
+      "source": "en/products/wk-003",
+      "destination": "/en/products/wk-003/index.html"
+    },
+    {
+      "source": "en/products/wk-003/",
+      "destination": "/en/products/wk-003/index.html"
+    },
+    {
+      "source": "en/products/wk-004",
+      "destination": "/en/products/wk-004/index.html"
+    },
+    {
+      "source": "en/products/wk-004/",
+      "destination": "/en/products/wk-004/index.html"
+    },
+    {
+      "source": "en/products/wk-005",
+      "destination": "/en/products/wk-005/index.html"
+    },
+    {
+      "source": "en/products/wk-005/",
+      "destination": "/en/products/wk-005/index.html"
+    },
+    {
+      "source": "en/products/wk-006",
+      "destination": "/en/products/wk-006/index.html"
+    },
+    {
+      "source": "en/products/wk-006/",
+      "destination": "/en/products/wk-006/index.html"
+    },
+    {
+      "source": "en/products/wk-007",
+      "destination": "/en/products/wk-007/index.html"
+    },
+    {
+      "source": "en/products/wk-007/",
+      "destination": "/en/products/wk-007/index.html"
+    },
+    {
+      "source": "en/products/wk-008",
+      "destination": "/en/products/wk-008/index.html"
+    },
+    {
+      "source": "en/products/wk-008/",
+      "destination": "/en/products/wk-008/index.html"
+    },
+    {
+      "source": "en/products/wk-009",
+      "destination": "/en/products/wk-009/index.html"
+    },
+    {
+      "source": "en/products/wk-009/",
+      "destination": "/en/products/wk-009/index.html"
+    },
+    {
+      "source": "en/products/wk-010",
+      "destination": "/en/products/wk-010/index.html"
+    },
+    {
+      "source": "en/products/wk-010/",
+      "destination": "/en/products/wk-010/index.html"
+    },
+    {
+      "source": "en/products/wk-011",
+      "destination": "/en/products/wk-011/index.html"
+    },
+    {
+      "source": "en/products/wk-011/",
+      "destination": "/en/products/wk-011/index.html"
+    },
+    {
+      "source": "en/products/wk-012",
+      "destination": "/en/products/wk-012/index.html"
+    },
+    {
+      "source": "en/products/wk-012/",
+      "destination": "/en/products/wk-012/index.html"
+    },
+    {
+      "source": "ru/products/wk-001",
+      "destination": "/ru/products/wk-001/index.html"
+    },
+    {
+      "source": "ru/products/wk-001/",
+      "destination": "/ru/products/wk-001/index.html"
+    },
+    {
+      "source": "ru/products/wk-002",
+      "destination": "/ru/products/wk-002/index.html"
+    },
+    {
+      "source": "ru/products/wk-002/",
+      "destination": "/ru/products/wk-002/index.html"
+    },
+    {
+      "source": "ru/products/wk-003",
+      "destination": "/ru/products/wk-003/index.html"
+    },
+    {
+      "source": "ru/products/wk-003/",
+      "destination": "/ru/products/wk-003/index.html"
+    },
+    {
+      "source": "ru/products/wk-004",
+      "destination": "/ru/products/wk-004/index.html"
+    },
+    {
+      "source": "ru/products/wk-004/",
+      "destination": "/ru/products/wk-004/index.html"
+    },
+    {
+      "source": "ru/products/wk-005",
+      "destination": "/ru/products/wk-005/index.html"
+    },
+    {
+      "source": "ru/products/wk-005/",
+      "destination": "/ru/products/wk-005/index.html"
+    },
+    {
+      "source": "ru/products/wk-006",
+      "destination": "/ru/products/wk-006/index.html"
+    },
+    {
+      "source": "ru/products/wk-006/",
+      "destination": "/ru/products/wk-006/index.html"
+    },
+    {
+      "source": "ru/products/wk-007",
+      "destination": "/ru/products/wk-007/index.html"
+    },
+    {
+      "source": "ru/products/wk-007/",
+      "destination": "/ru/products/wk-007/index.html"
+    },
+    {
+      "source": "ru/products/wk-008",
+      "destination": "/ru/products/wk-008/index.html"
+    },
+    {
+      "source": "ru/products/wk-008/",
+      "destination": "/ru/products/wk-008/index.html"
+    },
+    {
+      "source": "ru/products/wk-009",
+      "destination": "/ru/products/wk-009/index.html"
+    },
+    {
+      "source": "ru/products/wk-009/",
+      "destination": "/ru/products/wk-009/index.html"
+    },
+    {
+      "source": "ru/products/wk-010",
+      "destination": "/ru/products/wk-010/index.html"
+    },
+    {
+      "source": "ru/products/wk-010/",
+      "destination": "/ru/products/wk-010/index.html"
+    },
+    {
+      "source": "ru/products/wk-011",
+      "destination": "/ru/products/wk-011/index.html"
+    },
+    {
+      "source": "ru/products/wk-011/",
+      "destination": "/ru/products/wk-011/index.html"
+    },
+    {
+      "source": "ru/products/wk-012",
+      "destination": "/ru/products/wk-012/index.html"
+    },
+    {
+      "source": "ru/products/wk-012/",
+      "destination": "/ru/products/wk-012/index.html"
     }
   ]
 }
