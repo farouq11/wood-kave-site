@@ -18,7 +18,7 @@ header{position:sticky;top:0;z-index:50;background:repeating-linear-gradient(93d
 .search{flex:1;display:flex;background:#fbf3e4;border-radius:9px;padding:0 14px;align-items:center;gap:8px}
 .search input{flex:1;border:0;background:transparent;padding:13px 0;outline:0;min-width:0}
 .head-actions{display:flex;gap:10px;align-items:center}
-.account-btn,.cart-btn{border:1px solid #a97a4b;background:repeating-linear-gradient(93deg,rgba(255,255,255,.06) 0 3px,transparent 3px 8px),linear-gradient(180deg,#8a5127,#6f3d1d);color:#fff;border-radius:10px;padding:9px 15px;font-weight:700;position:relative;white-space:nowrap;display:inline-flex;align-items:center;gap:7px}
+.cart-btn{border:1px solid #a97a4b;background:repeating-linear-gradient(93deg,rgba(255,255,255,.06) 0 3px,transparent 3px 8px),linear-gradient(180deg,#8a5127,#6f3d1d);color:#fff;border-radius:10px;padding:9px 15px;font-weight:700;position:relative;white-space:nowrap;display:inline-flex;align-items:center;gap:7px}
 .cart-btn{padding:7px 13px}
 .cart-count{position:absolute;top:1px;left:1px;background:#d97706;color:#fff;border:2px solid #fff3e0;border-radius:999px;min-width:20px;height:20px;display:grid;place-items:center;font-size:12px;padding:0 5px}
 nav{border-top:1px solid rgba(255,255,255,.16);background:rgba(0,0,0,.14)}
@@ -103,14 +103,14 @@ footer h4{color:#232933;margin-top:0}footer a{display:block;margin:7px 0}
 .toast{position:fixed;bottom:24px;right:50%;transform:translate(50%,90px);background:#232933;color:#fff;padding:13px 22px;border-radius:10px;z-index:130;transition:.25s;box-shadow:0 8px 24px rgba(0,0,0,.25);max-width:92vw;text-align:center}
 .toast.show{transform:translate(50%,0)}
 @media(max-width:980px){.hero{grid-template-columns:1fr}.side-banners{grid-template-columns:1fr 1fr}.product-row,.grid{grid-template-columns:repeat(2,1fr)}.services{grid-template-columns:repeat(3,1fr)}.footer-grid{grid-template-columns:1fr 1fr}.search{display:none}.head{justify-content:space-between}}
-@media(max-width:560px){.product-row,.grid{grid-template-columns:1fr 1fr;gap:9px}.card{padding:9px}.card img{height:150px}.card h3{font-size:14px;min-height:64px}.price{font-size:16px}.services{grid-template-columns:repeat(2,1fr)}.side-banners{grid-template-columns:1fr}.quick{grid-template-columns:1fr}.logo{font-size:22px}.account-btn{padding:9px}.b2b{flex-direction:column;align-items:flex-start}.banner{padding:28px;min-height:280px}}
+@media(max-width:560px){.product-row,.grid{grid-template-columns:1fr 1fr;gap:9px}.card{padding:9px}.card img{height:150px}.card h3{font-size:14px;min-height:64px}.price{font-size:16px}.services{grid-template-columns:repeat(2,1fr)}.side-banners{grid-template-columns:1fr}.quick{grid-template-columns:1fr}.logo{font-size:22px}.b2b{flex-direction:column;align-items:flex-start}.banner{padding:28px;min-height:280px}}
 
 .lang-switch{display:inline-flex;border:1px solid #d8c3ae;border-radius:999px;overflow:hidden;background:#fff}
 .lang-switch a{padding:7px 13px;font-size:13px;font-weight:700;color:#7a5c3e;text-decoration:none}
 .lang-switch a.active{background:#7a4a21;color:#fff}
 
 /* mobile header fix 2026-12-25 */
-@media(max-width:640px){html,body{overflow-x:hidden}.head{flex-wrap:wrap;gap:10px;padding:10px 0}.logo{font-size:20px}.logo-mark{width:38px;height:38px}.lang-switch{order:3}.lang-switch a{padding:5px 10px;font-size:12px}.head-actions{margin-inline-start:auto;gap:6px}.account-btn,.cart-btn{padding:7px 10px;font-size:13px}.nav{gap:18px;scrollbar-width:none}.nav::-webkit-scrollbar{display:none}}
+@media(max-width:640px){html,body{overflow-x:hidden}.head{flex-wrap:wrap;gap:10px;padding:10px 0}.logo{font-size:20px}.logo-mark{width:38px;height:38px}.lang-switch{order:3}.lang-switch a{padding:5px 10px;font-size:12px}.head-actions{margin-inline-start:auto;gap:6px}.cart-btn{padding:7px 10px;font-size:13px}.nav{gap:18px;scrollbar-width:none}.nav::-webkit-scrollbar{display:none}}
 
 /* wooden footer 2026-12-25 */
 footer{background:repeating-linear-gradient(93deg,rgba(255,255,255,.045) 0 3px,transparent 3px 9px),linear-gradient(180deg,#6b3f1e,#3d2112);color:#f3e2c8;border-top:0}
@@ -132,7 +132,7 @@ footer a{text-decoration:underline;text-underline-offset:3px;font-weight:700}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="google-site-verification" content="Ovo1xblGnvZRR9AfYrZp1YNZlsHmHCHoqICpPgcE5bs" />
 <meta name="yandex-verification" content="ca4920a2067aba74" />
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "محصولات چوبی دست‌ساز چوب کاوه", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Product", "name": "اردوخوری چوبی سه‌خانه مدل موج کاوه", "sku": "WK-001", "image": "https://wood-kave.go.altare.global/assets/kaveh-wave.jpg", "description": "سه خانه جدا در یک بدنه موج‌دار؛ برای آجیل، خشکبار، زیتون و مزه‌های کنار سفره. فرم نرم و رگه چشمگیر چوب، آن را به قطعه اصلی میز پذیرایی تبدیل می‌کند.", "brand": {"@type": "Brand", "name": "چوب کاوه"}}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Product", "name": "اردوخوری چوبی پنج‌خانه مدل پنج‌خوان کاوه", "sku": "WK-002", "image": "https://wood-kave.go.altare.global/assets/kaveh-fivefold.jpg", "description": "پنج خانه کنار هم برای وقتی چند طعم را یکجا سرو می‌کنید؛ از آجیل و خشکبار تا خرما و شیرینی. انتخابی کاربردی برای مهمانی‌های خانوادگی و سفره ایرانی.", "brand": {"@type": "Brand", "name": "چوب کاوه"}}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Product", "name": "ظرف پذیرایی چوبی پنج‌کاسه مدل پنج چشمه", "sku": "WK-003", "image": "https://wood-kave.go.altare.global/assets/five-springs.jpg", "description": "پنج کاسه پیوسته در یک قطعه چوبی؛ هر خانه برای یک طعم جدا. هم برای پذیرایی روزمره کاربردی است، هم به‌عنوان هدیه‌ای متفاوت و ماندگار.", "brand": {"@type": "Brand", "name": "چوب کاوه"}}}, {"@type": "ListItem", "position": 4, "item": {"@type": "Product", "name": "شیرینی‌خوری چوبی بیضی مدل برگ کاوه", "sku": "WK-004", "image": "https://wood-kave.go.altare.global/assets/kaveh-leaf.jpg", "description": "ظرف بیضی با نقش برگ و لبه‌های دست‌تراش؛ برای سرو شیرینی، شکلات و میوه خشک. وقتی روی میز نیست هم مثل یک قطعه دکوری چوبی دیده می‌شود.", "brand": {"@type": "Brand", "name": "چوب کاوه"}}}, {"@type": "ListItem", "position": 5, "item": {"@type": "Product", "name": "اردوخوری چوبی دوخانه مدل روستیک کاوه", "sku": "WK-005", "image": "https://wood-kave.go.altare.global/assets/kaveh-rustic-duo.jpg", "description": "دو خانه عمیق با لبه طبیعی چوب؛ برای سرو جدا جدا آجیل و خشکبار، یا خرما و گردو کنار چای. فرم روستیک آن برای سفره‌های صمیمی و دورهمی ساخته شده است.", "brand": {"@type": "Brand", "name": "چوب کاوه"}}}, {"@type": "ListItem", "position": 6, "item": {"@type": "Product", "name": "شیرینی‌خوری چوبی طرح برگ مدل برگ کاوه", "sku": "WK-006", "image": "https://wood-kave.go.altare.global/assets/kaveh-leaf-stem.jpg", "description": "ظرف طرح برگ با ساقه و حلقه‌های سالانه نمایان چوب؛ برای سرو شیرینی، شکلات و میوه خشک و به‌عنوان قطعه دکوری وسط میز پذیرایی.", "brand": {"@type": "Brand", "name": "چوب کاوه"}}}, {"@type": "ListItem", "position": 7, "item": {"@type": "Product", "name": "آجیل‌خوری چوبی دفرمه مدل موج کاوه", "sku": "WK-007", "image": "https://wood-kave.go.altare.global/assets/kaveh-wave-bowl.jpg", "description": "کاسه چوبی با لبه موج‌دار و فرم آزاد؛ برای آجیل، تنقلات و میوه خشک روی میز جلو مبلی یا کنار چای عصرانه.", "brand": {"@type": "Brand", "name": "چوب کاوه"}}}, {"@type": "ListItem", "position": 8, "item": {"@type": "Product", "name": "اردوخوری چوبی دوخانه مدل هلال کاوه", "sku": "WK-008", "image": "https://wood-kave.go.altare.global/assets/kaveh-crescent.jpg", "description": "اردوخوری نیم‌دایره با چوب تیره و رگه برجسته؛ دو خانه برای سرو آجیل و شکلات یا مزه‌های کنار غذا، با ظاهری رسمی‌تر برای مهمانی.", "brand": {"@type": "Brand", "name": "چوب کاوه"}}}, {"@type": "ListItem", "position": 9, "item": {"@type": "Product", "name": "میوه‌خوری چوبی کشیده مدل رود کاوه", "sku": "WK-009", "image": "https://wood-kave.go.altare.global/assets/kaveh-river.jpg", "description": "ظرف کشیده و عمیق با مسیر موج‌دار شبیه رود؛ برای چیدن میوه روی میز ناهارخوری یا سرو نان و شیرینی در پذیرایی.", "brand": {"@type": "Brand", "name": "چوب کاوه"}}}, {"@type": "ListItem", "position": 10, "item": {"@type": "Product", "name": "ظرف سرو چوبی روستیک مدل تنه کاوه", "sku": "WK-010", "image": "https://wood-kave.go.altare.global/assets/kaveh-trunk.jpg", "description": "برش طبیعی تنه با گره نمایان چوب و لبه آزاد؛ برای سرو میوه، شیرینی و تنقلات و چیدمان روستیک کافه و خانه.", "brand": {"@type": "Brand", "name": "چوب کاوه"}}}, {"@type": "ListItem", "position": 11, "item": {"@type": "Product", "name": "اردوخوری چوبی دوخانه مدل نگین کاوه", "sku": "WK-011", "image": "https://wood-kave.go.altare.global/assets/kaveh-gem.jpg", "description": "اردوخوری مستطیلی دوخانه با حاشیه نقطه‌کاری دست‌ساز و گره طبیعی چوب؛ برای آجیل و خشکبار در مهمانی و هدیه‌ای خاص و تک‌نسخه.", "brand": {"@type": "Brand", "name": "چوب کاوه"}}}, {"@type": "ListItem", "position": 12, "item": {"@type": "Product", "name": "سینی سرو چوبی لبه موج‌دار مدل دریا کاوه", "sku": "WK-012", "image": "https://wood-kave.go.altare.global/assets/kaveh-sea-tray.jpg", "description": "سینی مستطیلی با لبه موج‌دار و چوب تیره؛ برای سرو چای و شیرینی، صبحانه یا چیدن شمع و دکور روی میز.", "brand": {"@type": "Brand", "name": "چوب کاوه"}}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "محصولات چوبی دست‌ساز چوب کاوه", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Product", "name": "اردوخوری چوبی سه‌خانه مدل موج کاوه", "sku": "WK-001", "image": "https://wood-kave.go.altare.global/assets/kaveh-wave.jpg", "description": "سه خانه جدا در یک بدنه موج‌دار؛ برای آجیل، خشکبار، زیتون و مزه‌های کنار سفره. فرم نرم و رگه چشمگیر چوب، آن را به قطعه اصلی میز پذیرایی تبدیل می‌کند.", "brand": {"@type": "Brand", "name": "چوب کاوه"}, "offers": {"@type": "Offer", "priceCurrency": "IRR", "price": 29000000, "availability": "https://schema.org/InStock", "url": "https://wood-kave.go.altare.global/products/wk-001/"}}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Product", "name": "اردوخوری چوبی پنج‌خانه مدل پنج‌خوان کاوه", "sku": "WK-002", "image": "https://wood-kave.go.altare.global/assets/kaveh-fivefold.jpg", "description": "پنج خانه کنار هم برای وقتی چند طعم را یکجا سرو می‌کنید؛ از آجیل و خشکبار تا خرما و شیرینی. انتخابی کاربردی برای مهمانی‌های خانوادگی و سفره ایرانی.", "brand": {"@type": "Brand", "name": "چوب کاوه"}, "offers": {"@type": "Offer", "priceCurrency": "IRR", "price": 34000000, "availability": "https://schema.org/InStock", "url": "https://wood-kave.go.altare.global/products/wk-002/"}}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Product", "name": "ظرف پذیرایی چوبی پنج‌کاسه مدل پنج چشمه", "sku": "WK-003", "image": "https://wood-kave.go.altare.global/assets/five-springs.jpg", "description": "پنج کاسه پیوسته در یک قطعه چوبی؛ هر خانه برای یک طعم جدا. هم برای پذیرایی روزمره کاربردی است، هم به‌عنوان هدیه‌ای متفاوت و ماندگار.", "brand": {"@type": "Brand", "name": "چوب کاوه"}, "offers": {"@type": "Offer", "priceCurrency": "IRR", "price": 32000000, "availability": "https://schema.org/InStock", "url": "https://wood-kave.go.altare.global/products/wk-003/"}}}, {"@type": "ListItem", "position": 4, "item": {"@type": "Product", "name": "شیرینی‌خوری چوبی بیضی مدل برگ کاوه", "sku": "WK-004", "image": "https://wood-kave.go.altare.global/assets/kaveh-leaf.jpg", "description": "ظرف بیضی با نقش برگ و لبه‌های دست‌تراش؛ برای سرو شیرینی، شکلات و میوه خشک. وقتی روی میز نیست هم مثل یک قطعه دکوری چوبی دیده می‌شود.", "brand": {"@type": "Brand", "name": "چوب کاوه"}, "offers": {"@type": "Offer", "priceCurrency": "IRR", "price": 24000000, "availability": "https://schema.org/InStock", "url": "https://wood-kave.go.altare.global/products/wk-004/"}}}, {"@type": "ListItem", "position": 5, "item": {"@type": "Product", "name": "اردوخوری چوبی دوخانه مدل روستیک کاوه", "sku": "WK-005", "image": "https://wood-kave.go.altare.global/assets/kaveh-rustic-duo.jpg", "description": "دو خانه عمیق با لبه طبیعی چوب؛ برای سرو جدا جدا آجیل و خشکبار، یا خرما و گردو کنار چای. فرم روستیک آن برای سفره‌های صمیمی و دورهمی ساخته شده است.", "brand": {"@type": "Brand", "name": "چوب کاوه"}, "offers": {"@type": "Offer", "priceCurrency": "IRR", "price": 26000000, "availability": "https://schema.org/InStock", "url": "https://wood-kave.go.altare.global/products/wk-005/"}}}, {"@type": "ListItem", "position": 6, "item": {"@type": "Product", "name": "شیرینی‌خوری چوبی طرح برگ مدل برگ کاوه", "sku": "WK-006", "image": "https://wood-kave.go.altare.global/assets/kaveh-leaf-stem.jpg", "description": "ظرف طرح برگ با ساقه و حلقه‌های سالانه نمایان چوب؛ برای سرو شیرینی، شکلات و میوه خشک و به‌عنوان قطعه دکوری وسط میز پذیرایی.", "brand": {"@type": "Brand", "name": "چوب کاوه"}, "offers": {"@type": "Offer", "priceCurrency": "IRR", "price": 31000000, "availability": "https://schema.org/InStock", "url": "https://wood-kave.go.altare.global/products/wk-006/"}}}, {"@type": "ListItem", "position": 7, "item": {"@type": "Product", "name": "آجیل‌خوری چوبی دفرمه مدل موج کاوه", "sku": "WK-007", "image": "https://wood-kave.go.altare.global/assets/kaveh-wave-bowl.jpg", "description": "کاسه چوبی با لبه موج‌دار و فرم آزاد؛ برای آجیل، تنقلات و میوه خشک روی میز جلو مبلی یا کنار چای عصرانه.", "brand": {"@type": "Brand", "name": "چوب کاوه"}, "offers": {"@type": "Offer", "priceCurrency": "IRR", "price": 18000000, "availability": "https://schema.org/InStock", "url": "https://wood-kave.go.altare.global/products/wk-007/"}}}, {"@type": "ListItem", "position": 8, "item": {"@type": "Product", "name": "اردوخوری چوبی دوخانه مدل هلال کاوه", "sku": "WK-008", "image": "https://wood-kave.go.altare.global/assets/kaveh-crescent.jpg", "description": "اردوخوری نیم‌دایره با چوب تیره و رگه برجسته؛ دو خانه برای سرو آجیل و شکلات یا مزه‌های کنار غذا، با ظاهری رسمی‌تر برای مهمانی.", "brand": {"@type": "Brand", "name": "چوب کاوه"}, "offers": {"@type": "Offer", "priceCurrency": "IRR", "price": 29000000, "availability": "https://schema.org/InStock", "url": "https://wood-kave.go.altare.global/products/wk-008/"}}}, {"@type": "ListItem", "position": 9, "item": {"@type": "Product", "name": "میوه‌خوری چوبی کشیده مدل رود کاوه", "sku": "WK-009", "image": "https://wood-kave.go.altare.global/assets/kaveh-river.jpg", "description": "ظرف کشیده و عمیق با مسیر موج‌دار شبیه رود؛ برای چیدن میوه روی میز ناهارخوری یا سرو نان و شیرینی در پذیرایی.", "brand": {"@type": "Brand", "name": "چوب کاوه"}, "offers": {"@type": "Offer", "priceCurrency": "IRR", "price": 33000000, "availability": "https://schema.org/InStock", "url": "https://wood-kave.go.altare.global/products/wk-009/"}}}, {"@type": "ListItem", "position": 10, "item": {"@type": "Product", "name": "ظرف سرو چوبی روستیک مدل تنه کاوه", "sku": "WK-010", "image": "https://wood-kave.go.altare.global/assets/kaveh-trunk.jpg", "description": "برش طبیعی تنه با گره نمایان چوب و لبه آزاد؛ برای سرو میوه، شیرینی و تنقلات و چیدمان روستیک کافه و خانه.", "brand": {"@type": "Brand", "name": "چوب کاوه"}, "offers": {"@type": "Offer", "priceCurrency": "IRR", "price": 28000000, "availability": "https://schema.org/InStock", "url": "https://wood-kave.go.altare.global/products/wk-010/"}}}, {"@type": "ListItem", "position": 11, "item": {"@type": "Product", "name": "اردوخوری چوبی دوخانه مدل نگین کاوه", "sku": "WK-011", "image": "https://wood-kave.go.altare.global/assets/kaveh-gem.jpg", "description": "اردوخوری مستطیلی دوخانه با حاشیه نقطه‌کاری دست‌ساز و گره طبیعی چوب؛ برای آجیل و خشکبار در مهمانی و هدیه‌ای خاص و تک‌نسخه.", "brand": {"@type": "Brand", "name": "چوب کاوه"}, "offers": {"@type": "Offer", "priceCurrency": "IRR", "price": 34000000, "availability": "https://schema.org/InStock", "url": "https://wood-kave.go.altare.global/products/wk-011/"}}}, {"@type": "ListItem", "position": 12, "item": {"@type": "Product", "name": "سینی سرو چوبی لبه موج‌دار مدل دریا کاوه", "sku": "WK-012", "image": "https://wood-kave.go.altare.global/assets/kaveh-sea-tray.jpg", "description": "سینی مستطیلی با لبه موج‌دار و چوب تیره؛ برای سرو چای و شیرینی، صبحانه یا چیدن شمع و دکور روی میز.", "brand": {"@type": "Brand", "name": "چوب کاوه"}, "offers": {"@type": "Offer", "priceCurrency": "IRR", "price": 27000000, "availability": "https://schema.org/InStock", "url": "https://wood-kave.go.altare.global/products/wk-012/"}}}]}</script>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
 <body>
@@ -140,14 +140,14 @@ footer a{text-decoration:underline;text-underline-offset:3px;font-weight:700}
 <header>
   <div class="container head">
     <a class="logo" href="#"><span class="logo-mark">ک</span><span>چوب کاوه<small>Wood Kave</small></span></a>
-    <label class="search"><svg width="21" height="21" viewBox="0 0 48 48" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="#7b4522" stroke-width="4"/><path d="M28 28l12 12" stroke="#a96a35" stroke-width="6" stroke-linecap="round"/></svg><input id="searchInput" type="search" placeholder="جست‌وجو در محصولات چوب کاوه"></label>
+    <label class="search"><svg width="21" height="21" viewBox="0 0 48 48" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="#7b4522" stroke-width="4"/><path d="M28 28l12 12" stroke="#a96a35" stroke-width="6" stroke-linecap="round"/></svg><input id="searchInput" type="search" placeholder="جست‌وجو در محصولات چوب کاوه" aria-label="جست‌وجوی محصول"></label>
     <div class="head-actions"><span class="lang-switch" aria-label="Language"><a href="./" class="active" onclick="localStorage.setItem('woodkave_lang','fa')"><svg width="18" height="13" viewBox="0 0 18 13" style="vertical-align:-2px;border-radius:2px;margin-inline-end:5px" aria-hidden="true"><rect width="18" height="4.4" fill="#239f40"/><rect y="4.4" width="18" height="4.2" fill="#fff"/><rect y="8.6" width="18" height="4.4" fill="#da0000"/><circle cx="9" cy="6.5" r="1.6" fill="#da0000"/></svg>فارسی</a><a href="en/" class="" onclick="localStorage.setItem('woodkave_lang','en')"><svg width="18" height="13" viewBox="0 0 18 13" style="vertical-align:-2px;border-radius:2px;margin-inline-end:5px" aria-hidden="true"><rect width="18" height="13" fill="#012169"/><path d="M0 0L18 13M18 0L0 13" stroke="#fff" stroke-width="2.6"/><path d="M0 0L18 13M18 0L0 13" stroke="#C8102E" stroke-width="1.1"/><path d="M9 0V13M0 6.5H18" stroke="#fff" stroke-width="4.2"/><path d="M9 0V13M0 6.5H18" stroke="#C8102E" stroke-width="2.5"/></svg>EN</a><a href="ru/" class="" onclick="localStorage.setItem('woodkave_lang','ru')"><svg width="18" height="13" viewBox="0 0 18 13" style="vertical-align:-2px;border-radius:2px;margin-inline-end:5px" aria-hidden="true"><rect width="18" height="4.4" fill="#fff"/><rect y="4.4" width="18" height="4.2" fill="#0039a6"/><rect y="8.6" width="18" height="4.4" fill="#d52b1e"/></svg>RU</a></span>
-      <button class="account-btn" id="accountBtn"><svg width="21" height="21" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="16" r="8" fill="#e8c79d" stroke="#5b3319" stroke-width="2"/><path d="M8 42c2-9 8-13 16-13s14 4 16 13z" fill="#c1844b" stroke="#5b3319" stroke-width="2"/></svg><span id="accountLabel">ورود | ثبت‌نام</span></button>
+      
       <button class="cart-btn" id="cartBtn" aria-label="سبد خرید چوبی"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 18c2-7 6-11 10-11s8 4 10 11" fill="none" stroke="#e8c79d" stroke-width="3.4" stroke-linecap="round"/><path d="M7 18h34l-3.4 17.2a5 5 0 0 1-4.9 4H15.3a5 5 0 0 1-4.9-4z" fill="#c1844b" stroke="#5b3319" stroke-width="2"/><path d="M8.5 25h31M10 32h28M17 19l2.4 19M24 19v19M31 19l-2.4 19" stroke="#7b4522" stroke-width="2" fill="none"/></svg><span class="cart-count" id="cartCount">۰</span></button>
     </div>
   </div>
   <nav><div class="container nav">
-    <a href="#"><svg width="26" height="26" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 24 24 8l18 16" fill="none" stroke="#8a5127" stroke-width="5" stroke-linecap="round"/><path d="M12 22v18h24V22" fill="#c1844b" stroke="#5b3319" stroke-width="2"/><path d="M13 28h22M13 34h22" stroke="#8a5127" stroke-width="2"/><rect x="20" y="29" width="8" height="11" rx="1" fill="#54300f"/></svg>خانه</a><a href="#products">☰ دسته‌بندی کالاها</a><a class="hot" href="#offers">٪ پیشنهاد شگفت‌انگیز</a>
+    <a href="#"><svg width="26" height="26" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 24 24 8l18 16" fill="none" stroke="#8a5127" stroke-width="5" stroke-linecap="round"/><path d="M12 22v18h24V22" fill="#c1844b" stroke="#5b3319" stroke-width="2"/><path d="M13 28h22M13 34h22" stroke="#8a5127" stroke-width="2"/><rect x="20" y="29" width="8" height="11" rx="1" fill="#54300f"/></svg>خانه</a><a href="#products">☰ دسته‌بندی کالاها</a><a class="hot" href="#offers">٪ منتخب چوب کاوه</a>
     <a href="#products">اردوخوری</a><a href="#products">ظرف سرو</a><a href="#b2b">سفارش سازمانی</a>
     <a href="#footer">درباره چوب کاوه</a><a href="#footer">پشتیبانی</a>
   </div></nav>
@@ -175,24 +175,23 @@ footer a{text-decoration:underline;text-underline-offset:3px;font-weight:700}
     <div class="service"><b>🏢</b>سفارش سازمانی</div>
   </section>
 
-  <section class="cats" id="cats"></section>
+  <section class="cats" id="cats"><a class="cat" href="#products"><img src="assets/kaveh-wave.jpg" alt="اردوخوری" width="1078" height="1280" loading="lazy" decoding="async">اردوخوری</a><a class="cat" href="#products"><img src="assets/five-springs.jpg" alt="ظرف سرو" width="960" height="1280" loading="lazy" decoding="async">ظرف سرو</a><a class="cat" href="#products"><img src="assets/kaveh-fivefold.jpg" alt="ست هدیه" width="960" height="1280" loading="lazy" decoding="async">ست هدیه</a><a class="cat" href="#products"><img src="assets/kaveh-leaf.jpg" alt="سفارش اختصاصی" width="960" height="1280" loading="lazy" decoding="async">سفارش اختصاصی</a></section>
 
   <section class="offers" id="offers">
-    <div class="offers-head"><h2>پیشنهاد شگفت‌انگیز</h2><span class="timer" id="timer">--:--:--</span></div>
-    <div class="product-row" id="offerGrid"></div>
+    <div class="offers-head"><h2>منتخب چوب کاوه</h2></div>
+    <div class="product-row" id="offerGrid"><article class="card"><a href="products/wk-001/"><img src="assets/kaveh-wave.jpg" alt="اردوخوری چوبی سه‌خانه مدل موج کاوه" width="1078" height="1280" loading="lazy" decoding="async"></a><h3><a href="products/wk-001/" style="color:inherit;text-decoration:none">اردوخوری چوبی سه‌خانه مدل موج کاوه</a></h3><div class="en">Kaveh Wave • WK-001</div><p style="font-size:13px;color:#6b5a4a;min-height:58px">سه خانه جدا در یک بدنه موج‌دار؛ برای آجیل، خشکبار، زیتون و مزه‌های کنار سفره. فرم نرم و رگه چشمگیر چوب، آن را به قطعه اصلی میز پذیرایی تبدیل می‌کند.</p><div class="price">۲۹٬۰۰۰٬۰۰۰ <small>ریال</small></div><div class="toman">معادل ۲٬۹۰۰٬۰۰۰ تومان</div><button class="btn brown" onclick="addToCart('WK-001')">افزودن به سبد خرید</button></article><article class="card"><a href="products/wk-002/"><img src="assets/kaveh-fivefold.jpg" alt="اردوخوری چوبی پنج‌خانه مدل پنج‌خوان کاوه" width="960" height="1280" loading="lazy" decoding="async"></a><h3><a href="products/wk-002/" style="color:inherit;text-decoration:none">اردوخوری چوبی پنج‌خانه مدل پنج‌خوان کاوه</a></h3><div class="en">Kaveh Fivefold • WK-002</div><p style="font-size:13px;color:#6b5a4a;min-height:58px">پنج خانه کنار هم برای وقتی چند طعم را یکجا سرو می‌کنید؛ از آجیل و خشکبار تا خرما و شیرینی. انتخابی کاربردی برای مهمانی‌های خانوادگی و سفره ایرانی.</p><div class="price">۳۴٬۰۰۰٬۰۰۰ <small>ریال</small></div><div class="toman">معادل ۳٬۴۰۰٬۰۰۰ تومان</div><button class="btn brown" onclick="addToCart('WK-002')">افزودن به سبد خرید</button></article><article class="card"><a href="products/wk-003/"><img src="assets/five-springs.jpg" alt="ظرف پذیرایی چوبی پنج‌کاسه مدل پنج چشمه" width="960" height="1280" loading="lazy" decoding="async"></a><h3><a href="products/wk-003/" style="color:inherit;text-decoration:none">ظرف پذیرایی چوبی پنج‌کاسه مدل پنج چشمه</a></h3><div class="en">Five Springs • WK-003</div><p style="font-size:13px;color:#6b5a4a;min-height:58px">پنج کاسه پیوسته در یک قطعه چوبی؛ هر خانه برای یک طعم جدا. هم برای پذیرایی روزمره کاربردی است، هم به‌عنوان هدیه‌ای متفاوت و ماندگار.</p><div class="price">۳۲٬۰۰۰٬۰۰۰ <small>ریال</small></div><div class="toman">معادل ۳٬۲۰۰٬۰۰۰ تومان</div><button class="btn brown" onclick="addToCart('WK-003')">افزودن به سبد خرید</button></article><article class="card"><a href="products/wk-004/"><img src="assets/kaveh-leaf.jpg" alt="شیرینی‌خوری چوبی بیضی مدل برگ کاوه" width="960" height="1280" loading="lazy" decoding="async"></a><h3><a href="products/wk-004/" style="color:inherit;text-decoration:none">شیرینی‌خوری چوبی بیضی مدل برگ کاوه</a></h3><div class="en">Kaveh Leaf • WK-004</div><p style="font-size:13px;color:#6b5a4a;min-height:58px">ظرف بیضی با نقش برگ و لبه‌های دست‌تراش؛ برای سرو شیرینی، شکلات و میوه خشک. وقتی روی میز نیست هم مثل یک قطعه دکوری چوبی دیده می‌شود.</p><div class="price">۲۴٬۰۰۰٬۰۰۰ <small>ریال</small></div><div class="toman">معادل ۲٬۴۰۰٬۰۰۰ تومان</div><button class="btn brown" onclick="addToCart('WK-004')">افزودن به سبد خرید</button></article></div>
   </section>
 
   <section class="section" id="products">
     <div class="section-head">
       <h2>محصولات چوب کاوه</h2>
       <select class="sort" id="sortSelect" aria-label="مرتب‌سازی">
-        <option value="popular">محبوب‌ترین</option>
+        <option value="popular">ترتیب پیش‌فرض</option>
         <option value="cheap">ارزان‌ترین</option>
         <option value="expensive">گران‌ترین</option>
-        <option value="discount">بیشترین تخفیف</option>
       </select>
     </div>
-    <div class="grid" id="productGrid"></div>
+    <div class="grid" id="productGrid"><article class="card"><a href="products/wk-001/"><img src="assets/kaveh-wave.jpg" alt="اردوخوری چوبی سه‌خانه مدل موج کاوه" width="1078" height="1280" loading="lazy" decoding="async"></a><h3><a href="products/wk-001/" style="color:inherit;text-decoration:none">اردوخوری چوبی سه‌خانه مدل موج کاوه</a></h3><div class="en">Kaveh Wave • WK-001</div><p style="font-size:13px;color:#6b5a4a;min-height:58px">سه خانه جدا در یک بدنه موج‌دار؛ برای آجیل، خشکبار، زیتون و مزه‌های کنار سفره. فرم نرم و رگه چشمگیر چوب، آن را به قطعه اصلی میز پذیرایی تبدیل می‌کند.</p><div class="price">۲۹٬۰۰۰٬۰۰۰ <small>ریال</small></div><div class="toman">معادل ۲٬۹۰۰٬۰۰۰ تومان</div><button class="btn brown" onclick="addToCart('WK-001')">افزودن به سبد خرید</button></article><article class="card"><a href="products/wk-002/"><img src="assets/kaveh-fivefold.jpg" alt="اردوخوری چوبی پنج‌خانه مدل پنج‌خوان کاوه" width="960" height="1280" loading="lazy" decoding="async"></a><h3><a href="products/wk-002/" style="color:inherit;text-decoration:none">اردوخوری چوبی پنج‌خانه مدل پنج‌خوان کاوه</a></h3><div class="en">Kaveh Fivefold • WK-002</div><p style="font-size:13px;color:#6b5a4a;min-height:58px">پنج خانه کنار هم برای وقتی چند طعم را یکجا سرو می‌کنید؛ از آجیل و خشکبار تا خرما و شیرینی. انتخابی کاربردی برای مهمانی‌های خانوادگی و سفره ایرانی.</p><div class="price">۳۴٬۰۰۰٬۰۰۰ <small>ریال</small></div><div class="toman">معادل ۳٬۴۰۰٬۰۰۰ تومان</div><button class="btn brown" onclick="addToCart('WK-002')">افزودن به سبد خرید</button></article><article class="card"><a href="products/wk-003/"><img src="assets/five-springs.jpg" alt="ظرف پذیرایی چوبی پنج‌کاسه مدل پنج چشمه" width="960" height="1280" loading="lazy" decoding="async"></a><h3><a href="products/wk-003/" style="color:inherit;text-decoration:none">ظرف پذیرایی چوبی پنج‌کاسه مدل پنج چشمه</a></h3><div class="en">Five Springs • WK-003</div><p style="font-size:13px;color:#6b5a4a;min-height:58px">پنج کاسه پیوسته در یک قطعه چوبی؛ هر خانه برای یک طعم جدا. هم برای پذیرایی روزمره کاربردی است، هم به‌عنوان هدیه‌ای متفاوت و ماندگار.</p><div class="price">۳۲٬۰۰۰٬۰۰۰ <small>ریال</small></div><div class="toman">معادل ۳٬۲۰۰٬۰۰۰ تومان</div><button class="btn brown" onclick="addToCart('WK-003')">افزودن به سبد خرید</button></article><article class="card"><a href="products/wk-004/"><img src="assets/kaveh-leaf.jpg" alt="شیرینی‌خوری چوبی بیضی مدل برگ کاوه" width="960" height="1280" loading="lazy" decoding="async"></a><h3><a href="products/wk-004/" style="color:inherit;text-decoration:none">شیرینی‌خوری چوبی بیضی مدل برگ کاوه</a></h3><div class="en">Kaveh Leaf • WK-004</div><p style="font-size:13px;color:#6b5a4a;min-height:58px">ظرف بیضی با نقش برگ و لبه‌های دست‌تراش؛ برای سرو شیرینی، شکلات و میوه خشک. وقتی روی میز نیست هم مثل یک قطعه دکوری چوبی دیده می‌شود.</p><div class="price">۲۴٬۰۰۰٬۰۰۰ <small>ریال</small></div><div class="toman">معادل ۲٬۴۰۰٬۰۰۰ تومان</div><button class="btn brown" onclick="addToCart('WK-004')">افزودن به سبد خرید</button></article><article class="card"><a href="products/wk-005/"><img src="assets/kaveh-rustic-duo.jpg" alt="اردوخوری چوبی دوخانه مدل روستیک کاوه" width="750" height="1000" loading="lazy" decoding="async"></a><h3><a href="products/wk-005/" style="color:inherit;text-decoration:none">اردوخوری چوبی دوخانه مدل روستیک کاوه</a></h3><div class="en">Kaveh Rustic Duo • WK-005</div><p style="font-size:13px;color:#6b5a4a;min-height:58px">دو خانه عمیق با لبه طبیعی چوب؛ برای سرو جدا جدا آجیل و خشکبار، یا خرما و گردو کنار چای. فرم روستیک آن برای سفره‌های صمیمی و دورهمی ساخته شده است.</p><div class="price">۲۶٬۰۰۰٬۰۰۰ <small>ریال</small></div><div class="toman">معادل ۲٬۶۰۰٬۰۰۰ تومان</div><button class="btn brown" onclick="addToCart('WK-005')">افزودن به سبد خرید</button></article><article class="card"><a href="products/wk-006/"><img src="assets/kaveh-leaf-stem.jpg" alt="شیرینی‌خوری چوبی طرح برگ مدل برگ کاوه" width="750" height="1000" loading="lazy" decoding="async"></a><h3><a href="products/wk-006/" style="color:inherit;text-decoration:none">شیرینی‌خوری چوبی طرح برگ مدل برگ کاوه</a></h3><div class="en">Kaveh Leaf Stem • WK-006</div><p style="font-size:13px;color:#6b5a4a;min-height:58px">ظرف طرح برگ با ساقه و حلقه‌های سالانه نمایان چوب؛ برای سرو شیرینی، شکلات و میوه خشک و به‌عنوان قطعه دکوری وسط میز پذیرایی.</p><div class="price">۳۱٬۰۰۰٬۰۰۰ <small>ریال</small></div><div class="toman">معادل ۳٬۱۰۰٬۰۰۰ تومان</div><button class="btn brown" onclick="addToCart('WK-006')">افزودن به سبد خرید</button></article><article class="card"><a href="products/wk-007/"><img src="assets/kaveh-wave-bowl.jpg" alt="آجیل‌خوری چوبی دفرمه مدل موج کاوه" width="750" height="1000" loading="lazy" decoding="async"></a><h3><a href="products/wk-007/" style="color:inherit;text-decoration:none">آجیل‌خوری چوبی دفرمه مدل موج کاوه</a></h3><div class="en">Kaveh Wave Bowl • WK-007</div><p style="font-size:13px;color:#6b5a4a;min-height:58px">کاسه چوبی با لبه موج‌دار و فرم آزاد؛ برای آجیل، تنقلات و میوه خشک روی میز جلو مبلی یا کنار چای عصرانه.</p><div class="price">۱۸٬۰۰۰٬۰۰۰ <small>ریال</small></div><div class="toman">معادل ۱٬۸۰۰٬۰۰۰ تومان</div><button class="btn brown" onclick="addToCart('WK-007')">افزودن به سبد خرید</button></article><article class="card"><a href="products/wk-008/"><img src="assets/kaveh-crescent.jpg" alt="اردوخوری چوبی دوخانه مدل هلال کاوه" width="750" height="1000" loading="lazy" decoding="async"></a><h3><a href="products/wk-008/" style="color:inherit;text-decoration:none">اردوخوری چوبی دوخانه مدل هلال کاوه</a></h3><div class="en">Kaveh Crescent • WK-008</div><p style="font-size:13px;color:#6b5a4a;min-height:58px">اردوخوری نیم‌دایره با چوب تیره و رگه برجسته؛ دو خانه برای سرو آجیل و شکلات یا مزه‌های کنار غذا، با ظاهری رسمی‌تر برای مهمانی.</p><div class="price">۲۹٬۰۰۰٬۰۰۰ <small>ریال</small></div><div class="toman">معادل ۲٬۹۰۰٬۰۰۰ تومان</div><button class="btn brown" onclick="addToCart('WK-008')">افزودن به سبد خرید</button></article><article class="card"><a href="products/wk-009/"><img src="assets/kaveh-river.jpg" alt="میوه‌خوری چوبی کشیده مدل رود کاوه" width="750" height="1000" loading="lazy" decoding="async"></a><h3><a href="products/wk-009/" style="color:inherit;text-decoration:none">میوه‌خوری چوبی کشیده مدل رود کاوه</a></h3><div class="en">Kaveh River • WK-009</div><p style="font-size:13px;color:#6b5a4a;min-height:58px">ظرف کشیده و عمیق با مسیر موج‌دار شبیه رود؛ برای چیدن میوه روی میز ناهارخوری یا سرو نان و شیرینی در پذیرایی.</p><div class="price">۳۳٬۰۰۰٬۰۰۰ <small>ریال</small></div><div class="toman">معادل ۳٬۳۰۰٬۰۰۰ تومان</div><button class="btn brown" onclick="addToCart('WK-009')">افزودن به سبد خرید</button></article><article class="card"><a href="products/wk-010/"><img src="assets/kaveh-trunk.jpg" alt="ظرف سرو چوبی روستیک مدل تنه کاوه" width="750" height="1000" loading="lazy" decoding="async"></a><h3><a href="products/wk-010/" style="color:inherit;text-decoration:none">ظرف سرو چوبی روستیک مدل تنه کاوه</a></h3><div class="en">Kaveh Trunk • WK-010</div><p style="font-size:13px;color:#6b5a4a;min-height:58px">برش طبیعی تنه با گره نمایان چوب و لبه آزاد؛ برای سرو میوه، شیرینی و تنقلات و چیدمان روستیک کافه و خانه.</p><div class="price">۲۸٬۰۰۰٬۰۰۰ <small>ریال</small></div><div class="toman">معادل ۲٬۸۰۰٬۰۰۰ تومان</div><button class="btn brown" onclick="addToCart('WK-010')">افزودن به سبد خرید</button></article><article class="card"><a href="products/wk-011/"><img src="assets/kaveh-gem.jpg" alt="اردوخوری چوبی دوخانه مدل نگین کاوه" width="750" height="1000" loading="lazy" decoding="async"></a><h3><a href="products/wk-011/" style="color:inherit;text-decoration:none">اردوخوری چوبی دوخانه مدل نگین کاوه</a></h3><div class="en">Kaveh Gem • WK-011</div><p style="font-size:13px;color:#6b5a4a;min-height:58px">اردوخوری مستطیلی دوخانه با حاشیه نقطه‌کاری دست‌ساز و گره طبیعی چوب؛ برای آجیل و خشکبار در مهمانی و هدیه‌ای خاص و تک‌نسخه.</p><div class="price">۳۴٬۰۰۰٬۰۰۰ <small>ریال</small></div><div class="toman">معادل ۳٬۴۰۰٬۰۰۰ تومان</div><button class="btn brown" onclick="addToCart('WK-011')">افزودن به سبد خرید</button></article><article class="card"><a href="products/wk-012/"><img src="assets/kaveh-sea-tray.jpg" alt="سینی سرو چوبی لبه موج‌دار مدل دریا کاوه" width="750" height="1000" loading="lazy" decoding="async"></a><h3><a href="products/wk-012/" style="color:inherit;text-decoration:none">سینی سرو چوبی لبه موج‌دار مدل دریا کاوه</a></h3><div class="en">Kaveh Sea Tray • WK-012</div><p style="font-size:13px;color:#6b5a4a;min-height:58px">سینی مستطیلی با لبه موج‌دار و چوب تیره؛ برای سرو چای و شیرینی، صبحانه یا چیدن شمع و دکور روی میز.</p><div class="price">۲۷٬۰۰۰٬۰۰۰ <small>ریال</small></div><div class="toman">معادل ۲٬۷۰۰٬۰۰۰ تومان</div><button class="btn brown" onclick="addToCart('WK-012')">افزودن به سبد خرید</button></article></div>
     <p id="noResult" class="empty" hidden>محصولی با این جست‌وجو پیدا نشد.</p>
   </section>
 
@@ -206,9 +205,9 @@ footer a{text-decoration:underline;text-underline-offset:3px;font-weight:700}
   <div class="container">
     <div class="footer-grid">
       <div><h4>چوب کاوه</h4><p>چوب کاوه ظروف و مصنوعات چوبی را با دست می‌سازد؛ برای سفره خانه، هدیه‌دادن و کسب‌وکارهایی که جزئیات برایشان مهم است.</p></div>
-      <div><h4>خرید</h4><a href="#products">همه محصولات</a><a href="#offers">پیشنهاد شگفت‌انگیز</a><a href="#b2b">سفارش سازمانی</a></div>
-      <div><h4>تماس برای خرید</h4><a href="mailto:farouqmohmadi@gmail.com">ایمیل: farouqmohmadi@gmail.com</a><a href="https://t.me/Farouq722" target="_blank" rel="noopener">تلگرام: @Farouq722</a><a href="https://www.instagram.com/nasrinkaveh" target="_blank" rel="noopener">اینستاگرام: @NASRINKAVEH</a><a href="#products">ثبت سفارش و پرداخت کریپتو (USDT)</a><p>برای خرید، محصول را به سبد اضافه کنید و سفارش را با ایمیل یا تلگرام بفرستید. پرداخت با تتر (USDT) روی شبکه BEP20 (BNB Chain) انجام می‌شود؛ آدرس کیف پول و مبلغ دقیق بعد از تأیید موجودی و هزینه ارسال اعلام می‌شود.</p><p dir="ltr" style="word-break:break-all;font-size:12px">USDT (BEP20): 0x3e906Cbc7C4deCdcADe485619F1A67CaDdBf2F2F</p></div>
-      <div><h4>حساب کاربری</h4><a href="#" onclick="openAccount(event)">ورود به حساب</a><a href="#" onclick="openCart(event)">سبد خرید</a></div>
+      <div><h4>خرید</h4><a href="#products">همه محصولات</a><a href="#offers">منتخب چوب کاوه</a><a href="#b2b">سفارش سازمانی</a></div>
+      <div><h4>تماس برای خرید</h4><a href="mailto:farouqmohmadi@gmail.com">ایمیل: farouqmohmadi@gmail.com</a><a href="https://t.me/Farouq722" target="_blank" rel="noopener">تلگرام: @Farouq722</a><a href="https://www.instagram.com/nasrinkaveh" target="_blank" rel="noopener">اینستاگرام: @NASRINKAVEH</a><a href="#products">ثبت سفارش و پرداخت کریپتو (USDT)</a><p>برای خرید، محصول را به سبد اضافه کنید و سفارش را با ایمیل یا تلگرام بفرستید. پرداخت با تتر (USDT) روی شبکه BEP20 (BNB Chain) انجام می‌شود؛ آدرس کیف پول در مرحله ثبت سفارش نمایش داده می‌شود، اما مبلغ دقیق بعد از تأیید موجودی و هزینه ارسال اعلام می‌شود؛ قبل از تأیید فروشنده هیچ مبلغی واریز نکنید.</p></div>
+      <div><h4>دسترسی سریع</h4><a href="#products">همه محصولات</a><a href="#" onclick="openCart(event)">سبد خرید</a></div>
     </div>
     <div class="copy">© چوب کاوه — Wood Kave</div>
   </div>
@@ -221,12 +220,6 @@ footer a{text-decoration:underline;text-underline-offset:3px;font-weight:700}
   <div class="cart-foot" id="cartFoot"></div>
 </aside>
 
-<div class="modal" id="accountModal">
-  <div class="modal-box">
-    <button class="close" onclick="closeAll()">×</button>
-    <h2 style="margin:0">حساب کاربری چوب کاوه</h2>
-    <div id="accountBody"></div>
-  </div>
 </div>
 
 <div class="modal" id="quickModal">
@@ -264,17 +257,13 @@ const products=[
 const fa=n=>Number(n).toLocaleString('fa-IR');
 const money=n=>fa(n)+' ریال';
 let cart=JSON.parse(localStorage.getItem('woodkave_cart')||'{}');
-let user=JSON.parse(localStorage.getItem('woodkave_user')||'null');
-let accountMode='login';
+localStorage.removeItem('woodkave_account');localStorage.removeItem('woodkave_user');
 
-function discount(p){return Math.round((1-p.price/p.old)*100)}
 function card(p){
  return `<article class="card">
-  <span class="badge">٪${fa(discount(p))}</span>
-  <img src="${p.img}" alt="${p.name}" onclick="quickView('${p.id}')" style="cursor:pointer">
-  <h3>${p.name}</h3><div class="en">${p.en} • ${p.id}</div>
-  <div class="rate">★ ${p.rate} <span style="color:#999">(دست‌ساز)</span></div>
-  <div class="old">${fa(p.old)}</div>
+  <a href="products/${p.id.toLowerCase()}/"><img src="${p.img}" alt="${p.name}" width="750" height="1000" loading="lazy" decoding="async"></a>
+  <h3><a href="products/${p.id.toLowerCase()}/" style="color:inherit;text-decoration:none">${p.name}</a></h3><div class="en">${p.en} • ${p.id}</div>
+  <p style="font-size:13px;color:#6b5a4a;min-height:58px">${p.desc}</p>
   <div class="price">${fa(p.price)} <small>ریال</small></div>
   <div class="toman">معادل ${fa(p.price/10)} تومان</div>
   <button class="btn brown" onclick="addToCart('${p.id}')">افزودن به سبد خرید</button>
@@ -286,27 +275,26 @@ function renderProducts(){
  let list=products.filter(p=>(p.name+p.en+p.cat).includes(q));
  if(sort==='cheap')list.sort((a,b)=>a.price-b.price);
  if(sort==='expensive')list.sort((a,b)=>b.price-a.price);
- if(sort==='discount')list.sort((a,b)=>discount(b)-discount(a));
  document.getElementById('productGrid').innerHTML=list.map(card).join('');
  document.getElementById('noResult').hidden=list.length>0;
 }
 function renderOffers(){document.getElementById('offerGrid').innerHTML=products.slice(0,4).map(card).join('')}
 function renderCats(){
  const cats=[['اردوخوری',products[0].img],['ظرف سرو',products[2].img],['ست هدیه',products[1].img],['سفارش اختصاصی',products[3].img]];
- document.getElementById('cats').innerHTML=cats.map(c=>`<a class="cat" href="#products"><img src="${c[1]}" alt="${c[0]}">${c[0]}</a>`).join('');
+ document.getElementById('cats').innerHTML=cats.map(c=>`<a class="cat" href="#products"><img src="${c[1]}" alt="${c[0]}" width="750" height="1000" loading="lazy" decoding="async">${c[0]}</a>`).join('');
 }
 function saveCart(){localStorage.setItem('woodkave_cart',JSON.stringify(cart));renderCart()}
 function addToCart(id){cart[id]=(cart[id]||0)+1;saveCart();toast('محصول به سبد خرید اضافه شد');openCart()}
 function changeQty(id,d){cart[id]=(cart[id]||0)+d;if(cart[id]<=0)delete cart[id];saveCart()}
 function removeItem(id){delete cart[id];saveCart()}
 function cartTotals(){
- let count=0,total=0,oldTotal=0;
+ let count=0,total=0;
  for(const [id,qty] of Object.entries(cart)){
   const p=products.find(x=>x.id===id);if(!p)continue;
-  count+=qty;total+=p.price*qty;oldTotal+=p.old*qty;
+  count+=qty;total+=p.price*qty;
  }
  const shipping=total===0?0:(total>=50000000?0:1200000);
- return {count,total,oldTotal,shipping,final:total+shipping,profit:oldTotal-total};
+ return {count,total,shipping,final:total+shipping};
 }
 function renderCart(){
  const t=cartTotals();
@@ -317,7 +305,7 @@ function renderCart(){
  }
  box.innerHTML=Object.entries(cart).map(([id,qty])=>{
   const p=products.find(x=>x.id===id);
-  return `<div class="cart-item"><img src="${p.img}" alt="${p.name}"><div>
+  return `<div class="cart-item"><img src="${p.img}" alt="${p.name}" width="750" height="1000" decoding="async"><div>
    <h4>${p.name}</h4><div>${money(p.price)}</div>
    <span class="qty"><button onclick="changeQty('${id}',1)">+</button>${fa(qty)}<button onclick="changeQty('${id}',-1)">−</button></span>
    <button class="remove" onclick="removeItem('${id}')">حذف</button>
@@ -325,7 +313,6 @@ function renderCart(){
  }).join('');
  foot.innerHTML=`
   <div class="row"><span>قیمت کالاها</span><span>${money(t.total)}</span></div>
-  <div class="row"><span>سود شما از خرید</span><span style="color:#b45309">${money(t.profit)}</span></div>
   <div class="row"><span>هزینه ارسال</span><span>${t.shipping?money(t.shipping):'رایگان'}</span></div>
   <div class="row total"><span>مبلغ قابل پرداخت</span><span>${money(t.final)}</span></div>
   <button class="btn" onclick="openCheckout()">ادامه و ثبت سفارش</button>`;
@@ -339,63 +326,20 @@ function closeAll(){
 function quickView(id){
  const p=products.find(x=>x.id===id);
  document.getElementById('quickBody').innerHTML=`<div class="quick">
-  <img src="${p.img}" alt="${p.name}">
-  <div><small>${p.cat} • کد ${p.id}</small><h2>${p.name}</h2><div class="en">${p.en}</div>
-  <div class="rate">★ ${p.rate}</div><p>${p.desc}</p>
+  <img src="${p.img}" alt="${p.name}" width="750" height="1000" decoding="async">
+  <div><small>${p.cat} • کد ${p.id}</small><h2>${p.name}</h2><div class="en">${p.en}</div><p>${p.desc}</p>
   <p>✓ ساخته‌شده با دست؛ رگه و رنگ هر قطعه متفاوت است<br>✓ امکان حکاکی اسم، پیام یا لوگو<br>✓ برای ماندگاری بیشتر، در آب خیسانده نشود و با دستمال مرطوب تمیز شود</p>
-  <div class="old">${fa(p.old)} ریال</div>
   <div class="price" style="justify-content:flex-start">${fa(p.price)} <small>ریال</small></div>
   <div class="toman" style="text-align:right">معادل ${fa(p.price/10)} تومان</div>
   <button class="btn" style="width:100%" onclick="closeAll();addToCart('${p.id}')">افزودن به سبد خرید</button></div></div>`;
  document.getElementById('quickModal').classList.add('open');
 }
-function renderAccount(){
- const btn=document.getElementById('accountBtn'),body=document.getElementById('accountBody');
- document.getElementById('accountLabel').textContent=user?user.name:'ورود | ثبت‌نام';
- if(user){
-  body.innerHTML=`<div class="note">خوش آمدید، <b>${user.name}</b><br>شماره موبایل: ${user.phone}</div>
-  <div class="row"><span>سفارش‌های من</span><span>${fa((JSON.parse(localStorage.getItem('woodkave_orders')||'[]')).length)} سفارش</span></div>
-  <div class="row"><span>سبد خرید</span><span>${fa(cartTotals().count)} کالا</span></div>
-  <button class="btn brown" style="width:100%;margin:12px 0" onclick="closeAll();openCart()">مشاهده سبد خرید</button>
-  <button class="btn" style="width:100%" onclick="logout()">خروج از حساب</button>`;
-  return;
- }
- body.innerHTML=`
-  <div class="tabs">
-   <button class="${accountMode==='login'?'active':''}" onclick="setAccountMode('login')">ورود</button>
-   <button class="${accountMode==='register'?'active':''}" onclick="setAccountMode('register')">ثبت‌نام</button>
-  </div>
-  ${accountMode==='register'?'<div class="field"><label>نام و نام خانوادگی</label><input id="accName" placeholder="مثلاً علی رضایی"></div>':''}
-  <div class="field"><label>شماره موبایل</label><input id="accPhone" inputmode="tel" placeholder="09xxxxxxxxx"></div>
-  <div class="field"><label>رمز عبور</label><input id="accPass" type="password" placeholder="حداقل ۶ نویسه"></div>
-  <button class="btn" style="width:100%" onclick="submitAccount()">${accountMode==='login'?'ورود':'ساخت حساب'}</button>
-  <p class="note" style="margin-top:14px">حساب کاربری فعلاً فقط روی همین مرورگر ذخیره می‌شود؛ برای خرید می‌توانید بدون حساب هم سفارش را با ایمیل ثبت کنید و با تتر (USDT) پرداخت کنید.</p>`;
-}
-function setAccountMode(m){accountMode=m;renderAccount()}
-function submitAccount(){
- const phone=document.getElementById('accPhone').value.trim();
- const pass=document.getElementById('accPass').value;
- const nameEl=document.getElementById('accName');
- const name=nameEl?nameEl.value.trim():'کاربر چوب کاوه';
- if(!/^09\d{9}$/.test(phone)){toast('شماره موبایل را درست وارد کنید');return}
- if(pass.length<6){toast('رمز عبور باید حداقل ۶ نویسه باشد');return}
- if(accountMode==='register'&&name.length<3){toast('نام را وارد کنید');return}
- const saved=JSON.parse(localStorage.getItem('woodkave_account')||'null');
- if(accountMode==='login'&&saved&&(saved.phone!==phone||saved.pass!==pass)){toast('شماره یا رمز عبور درست نیست');return}
- const account=saved&&accountMode==='login'?saved:{name,phone,pass};
- localStorage.setItem('woodkave_account',JSON.stringify(account));
- user={name:account.name,phone:account.phone};
- localStorage.setItem('woodkave_user',JSON.stringify(user));
- renderAccount();toast('وارد حساب کاربری شدید');
-}
-function logout(){user=null;localStorage.removeItem('woodkave_user');renderAccount();toast('از حساب خارج شدید')}
-function openAccount(e){if(e)e.preventDefault();renderAccount();document.getElementById('accountModal').classList.add('open')}
 function openCheckout(){
  const t=cartTotals();
  document.getElementById('checkoutBody').innerHTML=`
   <div class="row total"><span>مبلغ سفارش</span><span>${money(t.final)}</span></div>
-  <div class="field"><label>نام و نام خانوادگی</label><input id="ordName" placeholder="نام خریدار" value="${user?user.name:''}"></div>
-  <div class="field"><label>شماره موبایل</label><input id="ordPhone" inputmode="tel" placeholder="09xxxxxxxxx" value="${user?user.phone:''}"></div>
+  <div class="field"><label>نام و نام خانوادگی</label><input id="ordName" placeholder="نام خریدار"></div>
+  <div class="field"><label>شماره موبایل</label><input id="ordPhone" inputmode="tel" placeholder="09xxxxxxxxx"></div>
   <div class="field"><label>شهر</label><input id="ordCity" placeholder="شهر مقصد"></div>
   <div class="field"><label>نشانی کامل</label><textarea id="ordAddress" rows="3" placeholder="خیابان، پلاک، واحد"></textarea></div>
   <div class="field"><label>روش پرداخت</label><select id="ordPay"><option value="کریپتو USDT">پرداخت کریپتو با تتر (USDT)</option><option value="کارت‌به‌کارت">کارت‌به‌کارت (فاروق محمدی)</option><option value="هماهنگی با فروشنده">هماهنگی با فروشنده در ایمیل/تلگرام (@Farouq722)</option></select></div>
@@ -436,19 +380,12 @@ function toast(msg){
  const el=document.getElementById('toast');el.textContent=msg;el.classList.add('show');
  clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),3200);
 }
-function tickTimer(){
- const now=new Date(),end=new Date(now);end.setHours(23,59,59,999);
- let s=Math.max(0,Math.floor((end-now)/1000));
- const h=String(Math.floor(s/3600)).padStart(2,'0'),m=String(Math.floor(s%3600/60)).padStart(2,'0'),sec=String(s%60).padStart(2,'0');
- document.getElementById('timer').textContent=fa(h)+':'+fa(m)+':'+fa(sec);
-}
 document.getElementById('cartBtn').onclick=()=>openCart();
-document.getElementById('accountBtn').onclick=()=>openAccount();
 document.getElementById('overlay').onclick=closeAll;
 document.getElementById('searchInput').addEventListener('input',renderProducts);
 document.getElementById('sortSelect').addEventListener('change',renderProducts);
 document.querySelectorAll('.modal').forEach(m=>m.addEventListener('click',e=>{if(e.target===m)closeAll()}));
-renderCats();renderOffers();renderProducts();renderCart();renderAccount();tickTimer();setInterval(tickTimer,1000);
+renderCats();renderOffers();renderProducts();renderCart();
 </script>
 <script>
 (function(){

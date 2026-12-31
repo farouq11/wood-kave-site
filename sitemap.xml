@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://wood-kave.go.altare.global/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/"/>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://wood-kave.go.altare.global/en/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/"/>
@@ -18,10 +18,298 @@
   </url>
   <url>
     <loc>https://wood-kave.go.altare.global/ru/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/"/>
     <changefreq>weekly</changefreq><priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/products/wk-001/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-001/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-001/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-001/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/en/products/wk-001/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-001/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-001/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-001/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/ru/products/wk-001/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-001/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-001/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-001/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/products/wk-002/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-002/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-002/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-002/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/en/products/wk-002/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-002/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-002/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-002/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/ru/products/wk-002/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-002/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-002/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-002/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/products/wk-003/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-003/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-003/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-003/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/en/products/wk-003/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-003/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-003/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-003/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/ru/products/wk-003/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-003/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-003/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-003/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/products/wk-004/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-004/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-004/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-004/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/en/products/wk-004/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-004/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-004/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-004/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/ru/products/wk-004/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-004/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-004/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-004/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/products/wk-005/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-005/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-005/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-005/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/en/products/wk-005/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-005/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-005/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-005/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/ru/products/wk-005/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-005/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-005/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-005/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/products/wk-006/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-006/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-006/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-006/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/en/products/wk-006/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-006/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-006/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-006/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/ru/products/wk-006/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-006/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-006/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-006/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/products/wk-007/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-007/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-007/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-007/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/en/products/wk-007/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-007/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-007/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-007/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/ru/products/wk-007/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-007/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-007/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-007/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/products/wk-008/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-008/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-008/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-008/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/en/products/wk-008/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-008/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-008/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-008/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/ru/products/wk-008/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-008/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-008/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-008/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/products/wk-009/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-009/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-009/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-009/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/en/products/wk-009/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-009/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-009/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-009/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/ru/products/wk-009/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-009/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-009/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-009/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/products/wk-010/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-010/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-010/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-010/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/en/products/wk-010/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-010/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-010/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-010/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/ru/products/wk-010/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-010/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-010/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-010/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/products/wk-011/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-011/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-011/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-011/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/en/products/wk-011/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-011/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-011/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-011/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/ru/products/wk-011/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-011/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-011/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-011/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/products/wk-012/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-012/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-012/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-012/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/en/products/wk-012/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-012/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-012/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-012/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wood-kave.go.altare.global/ru/products/wk-012/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://wood-kave.go.altare.global/products/wk-012/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wood-kave.go.altare.global/en/products/wk-012/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wood-kave.go.altare.global/ru/products/wk-012/"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
   </url>
 </urlset>
